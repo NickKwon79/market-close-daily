@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-11-28 12:25 KST",
-  "as_of_date": "2026-11-28",
-  "as_of_weekday": "SAT",
-  "build_unix": 1795836340,
+  "as_of_kst": "2026-11-29 11:25 KST",
+  "as_of_date": "2026-11-29",
+  "as_of_weekday": "SUN",
+  "build_unix": 1795919121,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -153,13 +153,13 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1343.53,
+      "rate": 1333.9,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 159.28,
+      "rate": 159.51,
       "kind": "direct"
     },
     "EURUSD": {
@@ -198,18 +198,18 @@
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3668.5,
-      "change": 132.7,
-      "change_pct": 3.75
+      "price": 3639.6,
+      "change": 103.8,
+      "change_pct": 2.94
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 59866.73,
-      "change": -627.98,
-      "change_pct": -1.04
+      "price": 59276.8,
+      "change": -589.57,
+      "change_pct": -0.98
     },
     "ust10y": {
       "key": "ust10y",
@@ -231,6 +231,12 @@
     }
   },
   "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
+      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
+      "published": "Sat, 28 Nov 2026 13:56:15 GMT"
+    },
     {
       "source": "CNBC Markets",
       "title": "Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list",
@@ -262,118 +268,136 @@
       "published": "Fri, 27 Nov 2026 01:55:50 GMT"
     },
     {
-      "source": "CNBC Markets",
-      "title": "This missile maker's stock has fallen on expected U.S. military spending cuts, but its backlog reduces the risk",
-      "url": "https://www.cnbc.com/2026/11/25/rtx-stock-valuation-defense-budget.html",
-      "published": "Wed, 25 Nov 2026 17:07:12 GMT"
+      "source": "MarketWatch Top",
+      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 22:30:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-      "published": "Sat, 28 Nov 2026 00:00:00 GMT"
+      "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 22:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 23:30:00 GMT"
+      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+      "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 18:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 23:15:00 GMT"
+      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+      "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 18:03:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-      "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 20:16:00 GMT"
+      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+      "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 16:00:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-      "url": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 19:55:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "The warnings behind this week’s stock-market rally",
-      "url": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-      "published": "Fri, 27 Nov 2026 18:40:00 GMT"
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 15:30:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Eversource Energy CFO sells $196k in company shares",
-      "url": "https://www.investing.com/news/insider-trading-news/eversource-energy-cfo-sells-196k-in-company-shares-93CH-5054122",
-      "published": "2026-11-28 03:16:01"
+      "title": "Iran war threatens Saudi energy infrastructure as Houthi attacks intensify",
+      "url": "https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
+      "published": "2026-11-29 02:21:10"
     },
     {
       "source": "Investing.com News",
-      "title": "Are recent outages bad for software?",
-      "url": "https://www.investing.com/news/stock-market-news/are-recent-outages-bad-for-software-5054117",
-      "published": "2026-11-28 03:09:47"
+      "title": "College Board cyberattack exposes user data, disrupts account registration",
+      "url": "https://www.investing.com/news/economy-news/college-board-cyberattack-exposes-user-data-disrupts-account-registration-5054479",
+      "published": "2026-11-29 01:38:36"
     },
     {
       "source": "Investing.com News",
-      "title": "Glass Lewis backs Vail Resorts board in proxy fight with activist Oasis",
-      "url": "https://www.investing.com/news/stock-market-news/glass-lewis-backs-vail-resorts-board-in-proxy-fight-with-activist-oasis-5053937",
-      "published": "2026-11-28 02:42:20"
+      "title": "Health in Tech executive sells $10,733 in stock",
+      "url": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
+      "published": "2026-11-29 01:31:02"
     },
     {
       "source": "Investing.com News",
-      "title": "Global fashion brands shift orders from Bangladesh to India amid unrest",
-      "url": "https://www.investing.com/news/economic-indicators/exclusiveglobal-brands-shift-hundreds-of-millions-in-orders-from-bangladesh-to-india-amid-unrest-5053134",
-      "published": "2026-11-28 02:36:18"
+      "title": "Saba Capital buys $3,884 in Gabelli Healthcare & WellnessRx Trust",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-3884-in-gabelli-healthcare--wellnessrx-trust-93CH-5054471",
+      "published": "2026-11-29 01:15:48"
     },
     {
       "source": "Investing.com News",
-      "title": "AI stocks rebound: Catch the next move with AI picks at 60% off, Black Friday only",
-      "url": "https://www.investing.com/news/stock-market-news/ai-stocks-rebound-catch-the-next-move-with-ai-picks-at-60-off-black-friday-only-5054103",
-      "published": "2026-11-28 02:34:55"
+      "title": "Saba Capital sells $472,305 in PIMCO dynamic income strategy fund",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-472305-in-pimco-dynamic-income-strategy-fund-93CH-5054470",
+      "published": "2026-11-29 01:15:42"
     },
     {
       "source": "Investing.com News",
-      "title": "Entergy executive Daniel Falstad sells $499,535 in company stock",
-      "url": "https://www.investing.com/news/insider-trading-news/entergy-executive-daniel-falstad-sells-499535-in-company-stock-93CH-5054100",
-      "published": "2026-11-28 02:30:57"
+      "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
+      "url": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+      "published": "2026-11-29 01:12:18"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "China Import Logistics Fell 0.6% in January-October, Xinhua Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/china-import-logistics-fell-0-6-in-january-october-xinhua-says",
-      "published": "Sat, 28 Nov 2026 03:01:44 GMT"
+      "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+      "published": "Sun, 29 Nov 2026 01:00:00 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Jailed Brazil Beach Soccer Star Drawn Into Russia-US Spy Dispute",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/jailed-brazil-beach-soccer-star-drawn-into-russia-us-spy-dispute",
-      "published": "Fri, 27 Nov 2026 22:29:56 GMT"
+      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+      "published": "Sun, 29 Nov 2026 00:00:00 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Managing $300B for Ultra Wealthy Families: Masters in Business with Holly MacDonald",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-27/masters-in-business-with-holly-macdonald-video",
-      "published": "Fri, 27 Nov 2026 22:14:41 GMT"
+      "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+      "published": "Sat, 28 Nov 2026 23:40:22 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Emerging-Market Stocks Snag Best Week Since June on Tech Rebound",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/em-asia-stocks-set-for-weekly-gain-as-markets-regain-footing",
-      "published": "Fri, 27 Nov 2026 03:33:48 GMT"
+      "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+      "published": "Sat, 28 Nov 2026 21:37:26 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Hungary Credit Outlook Lifted by S&P on Budget and Euro Ambition",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/hungary-credit-outlook-lifted-by-s-p-on-budget-and-euro-ambition",
-      "published": "Fri, 27 Nov 2026 21:19:31 GMT"
+      "title": "Busiest Weekend For Holiday Shopping",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
+      "published": "Sat, 28 Nov 2026 16:16:58 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Brazil’s Real Caps Best Week Since 2020 as Trabuco Lifts Mood",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/brazil-assets-rally-after-lula-names-banker-luiz-carlos-trabuco-cappi-finance-minister",
-      "published": "Fri, 27 Nov 2026 01:08:00 GMT"
+      "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
+      "published": "Sat, 28 Nov 2026 14:39:36 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "The Russian billionaire with a secret stake in Tether",
+      "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 17:00:05 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Argentina loses bid to halt Falklands oil drilling",
+      "url": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 14:07:00 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+      "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 05:00:41 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "How to get more UK money into UK equity markets",
+      "url": "https://www.ft.com/content/71b43a99-b58e-492a-8227-9ea49bec9a5d?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 05:00:41 GMT"
     },
     {
       "source": "FT Markets",
@@ -386,30 +410,6 @@
       "title": "US tech stocks rise in latest market swing",
       "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
       "published": "Fri, 27 Nov 2026 20:08:09 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Trump’s Nvidia intervention has a cost for US stocks",
-      "url": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-      "published": "Fri, 27 Nov 2026 18:26:25 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "AI and the decryption nightmare",
-      "url": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
-      "published": "Fri, 27 Nov 2026 18:18:27 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Can AI crack encryption?",
-      "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-      "published": "Fri, 27 Nov 2026 18:16:51 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "EU weighs tighter export controls to prevent battery waste going to China",
-      "url": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65?syn-25a6b1a6=1",
-      "published": "Fri, 27 Nov 2026 13:26:26 GMT"
     }
   ],
   "summary": {

@@ -1,0 +1,451 @@
+{
+  "as_of_kst": "2026-11-29 11:25 KST",
+  "as_of_date": "2026-11-29",
+  "as_of_weekday": "SUN",
+  "build_unix": 1795919121,
+  "indexes": {
+    "sp500": {
+      "key": "sp500",
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "region": "USA",
+      "kind": "broad",
+      "price": 7297.49,
+      "change": 114.71,
+      "change_pct": 1.6,
+      "spark": [
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49
+      ],
+      "as_of": "2026-11-27"
+    },
+    "nasdaq": {
+      "key": "nasdaq",
+      "symbol": "^IXIC",
+      "name": "NASDAQ Composite",
+      "region": "USA",
+      "kind": "tech",
+      "price": 24129.5,
+      "change": 543.7,
+      "change_pct": 2.31,
+      "spark": [
+        22617.73,
+        24089.56,
+        23733.54,
+        23585.8,
+        24129.5
+      ],
+      "as_of": "2026-11-27"
+    },
+    "dow": {
+      "key": "dow",
+      "symbol": "^DJI",
+      "name": "Dow Jones 30",
+      "region": "USA",
+      "kind": "value",
+      "price": 50774.94,
+      "change": 591.99,
+      "change_pct": 1.18,
+      "spark": [
+        48147.33,
+        49595.31,
+        50018.7,
+        50182.95,
+        50774.94
+      ],
+      "as_of": "2026-11-27"
+    },
+    "kospi": {
+      "key": "kospi",
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "region": "KOREA",
+      "kind": "broad",
+      "price": 4915.68,
+      "change": 204.47,
+      "change_pct": 4.34,
+      "spark": [
+        4708.54,
+        5006.03,
+        4697.51,
+        4711.21,
+        4915.68
+      ],
+      "as_of": "2026-11-27"
+    },
+    "nikkei": {
+      "key": "nikkei",
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "region": "JAPAN",
+      "kind": "broad",
+      "price": 58711.11,
+      "change": 1211.95,
+      "change_pct": 2.11,
+      "spark": [
+        56436.65,
+        58644.63,
+        57011.62,
+        57499.16,
+        58711.11
+      ],
+      "as_of": "2026-11-27"
+    },
+    "hangseng": {
+      "key": "hangseng",
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "region": "HONG KONG",
+      "kind": "broad",
+      "price": 22694.77,
+      "change": 467.89,
+      "change_pct": 2.11,
+      "spark": [
+        22383.74,
+        22219.65,
+        21966.01,
+        22226.88,
+        22694.77
+      ],
+      "as_of": "2026-11-27"
+    },
+    "ftse": {
+      "key": "ftse",
+      "symbol": "^FTSE",
+      "name": "FTSE 100",
+      "region": "UK",
+      "kind": "broad",
+      "price": 10698.8,
+      "change": 89.5,
+      "change_pct": 0.84,
+      "spark": [
+        10480.8,
+        10467.1,
+        10426.9,
+        10609.3,
+        10698.8
+      ],
+      "as_of": "2026-11-27"
+    },
+    "dax": {
+      "key": "dax",
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "region": "GERMANY",
+      "kind": "broad",
+      "price": 25441.24,
+      "change": 225.72,
+      "change_pct": 0.9,
+      "spark": [
+        25337.27,
+        25017.81,
+        24702.13,
+        25215.52,
+        25441.24
+      ],
+      "as_of": "2026-11-27"
+    }
+  },
+  "fx": {
+    "USDKRW": {
+      "key": "USDKRW",
+      "pair": "USD/KRW",
+      "rate": 1333.9,
+      "kind": "direct"
+    },
+    "USDJPY": {
+      "key": "USDJPY",
+      "pair": "USD/JPY",
+      "rate": 159.51,
+      "kind": "direct"
+    },
+    "EURUSD": {
+      "key": "EURUSD",
+      "pair": "EUR/USD",
+      "rate": 1.0972,
+      "kind": "inverse"
+    },
+    "USDCNY": {
+      "key": "USDCNY",
+      "pair": "USD/CNY",
+      "rate": 6.6449,
+      "kind": "direct"
+    },
+    "DXY": {
+      "key": "DXY",
+      "pair": "DXY",
+      "rate": 104.01,
+      "change": 0.34,
+      "change_pct": 0.33,
+      "kind": "index"
+    }
+  },
+  "commodities": {
+    "wti": {
+      "key": "wti",
+      "symbol": "CL=F",
+      "name": "WTI Crude",
+      "unit": "$",
+      "price": 83.08,
+      "change": -0.6,
+      "change_pct": -0.72
+    },
+    "gold": {
+      "key": "gold",
+      "symbol": "GC=F",
+      "name": "Gold",
+      "unit": "$",
+      "price": 3639.6,
+      "change": 103.8,
+      "change_pct": 2.94
+    },
+    "btc": {
+      "key": "btc",
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "unit": "$",
+      "price": 59276.8,
+      "change": -589.57,
+      "change_pct": -0.98
+    },
+    "ust10y": {
+      "key": "ust10y",
+      "symbol": "^TNX",
+      "name": "10Y UST Yield",
+      "unit": "%",
+      "price": 4.94,
+      "change": 0.09,
+      "change_pct": 1.82
+    },
+    "vix": {
+      "key": "vix",
+      "symbol": "^VIX",
+      "name": "VIX",
+      "unit": "",
+      "price": 23.81,
+      "change": -2.99,
+      "change_pct": -11.16
+    }
+  },
+  "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
+      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
+      "published": "Sat, 28 Nov 2026 13:56:15 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list",
+      "url": "https://www.cnbc.com/2026/11/27/josh-brown-lost-a-bet-on-disney-it-is-now-on-his-best-stocks-in-the-market-list.html",
+      "published": "Fri, 27 Nov 2026 16:49:35 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Walmart is crushing SpaceX. Only one is a bargain",
+      "url": "https://www.cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html",
+      "published": "Fri, 27 Nov 2026 13:56:12 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Semiconductor chips are the new oil. Here's why",
+      "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+      "published": "Thu, 26 Nov 2026 17:52:15 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Nvidia's billion-dollar board bet: Who's protected as lawsuits mount?",
+      "url": "https://www.cnbc.com/2026/11/25/nvidias-billion-dollar-board-bet-whos-protected-as-lawsuits-mount.html",
+      "published": "Fri, 27 Nov 2026 14:47:33 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Anthropic teeters at $1 trillion market cap. Why it may stabilize from here",
+      "url": "https://www.cnbc.com/2026/11/25/anthropic-stock-ipo-analyst-outlook.html",
+      "published": "Fri, 27 Nov 2026 01:55:50 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 22:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 22:15:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+      "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 18:15:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+      "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 18:03:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+      "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 16:00:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "published": "Sat, 28 Nov 2026 15:30:00 GMT"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Iran war threatens Saudi energy infrastructure as Houthi attacks intensify",
+      "url": "https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
+      "published": "2026-11-29 02:21:10"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "College Board cyberattack exposes user data, disrupts account registration",
+      "url": "https://www.investing.com/news/economy-news/college-board-cyberattack-exposes-user-data-disrupts-account-registration-5054479",
+      "published": "2026-11-29 01:38:36"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Health in Tech executive sells $10,733 in stock",
+      "url": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
+      "published": "2026-11-29 01:31:02"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Saba Capital buys $3,884 in Gabelli Healthcare & WellnessRx Trust",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-3884-in-gabelli-healthcare--wellnessrx-trust-93CH-5054471",
+      "published": "2026-11-29 01:15:48"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Saba Capital sells $472,305 in PIMCO dynamic income strategy fund",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-472305-in-pimco-dynamic-income-strategy-fund-93CH-5054470",
+      "published": "2026-11-29 01:15:42"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
+      "url": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+      "published": "2026-11-29 01:12:18"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+      "published": "Sun, 29 Nov 2026 01:00:00 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+      "published": "Sun, 29 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+      "published": "Sat, 28 Nov 2026 23:40:22 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+      "published": "Sat, 28 Nov 2026 21:37:26 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Busiest Weekend For Holiday Shopping",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
+      "published": "Sat, 28 Nov 2026 16:16:58 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
+      "published": "Sat, 28 Nov 2026 14:39:36 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "The Russian billionaire with a secret stake in Tether",
+      "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 17:00:05 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Argentina loses bid to halt Falklands oil drilling",
+      "url": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 14:07:00 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+      "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 05:00:41 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "How to get more UK money into UK equity markets",
+      "url": "https://www.ft.com/content/71b43a99-b58e-492a-8227-9ea49bec9a5d?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 05:00:41 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Copper thieves prey on Japan’s ancient shrines in AI frenzy",
+      "url": "https://www.ft.com/content/98b72508-3d41-4f03-9a9a-bfb345e3a902?syn-25a6b1a6=1",
+      "published": "Sat, 28 Nov 2026 01:01:26 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "US tech stocks rise in latest market swing",
+      "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
+      "published": "Fri, 27 Nov 2026 20:08:09 GMT"
+    }
+  ],
+  "summary": {
+    "headlines": [
+      {
+        "title_ko": "美 CPI 서프라이즈에도 S&P 500·나스닥 사상최고 마감, 테크가 견인",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/05/13/stock-market-today.html",
+        "time_label": "23:00"
+      },
+      {
+        "title_ko": "연준, 인플레 둔화 흐름 속 추가 인하 경로 유지 관측",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/markets/us/fed-rate-cut-2026/",
+        "time_label": "21:30"
+      },
+      {
+        "title_ko": "삼성전자 CXL 메모리 양산 발표에 KOSPI 7,844 사상최고",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-05-14/kospi-record",
+        "time_label": "15:30"
+      },
+      {
+        "title_ko": "BOJ, 임금·물가 사이클 강화 시 추가 정상화 가능 시사",
+        "source": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/announcements/2026/",
+        "time_label": "10:00"
+      },
+      {
+        "title_ko": "英 1Q GDP 컨센서스 부합, 스타머 정치 리스크는 여전",
+        "source": "FT",
+        "url": "https://www.ft.com/content/uk-gdp-2026q1",
+        "time_label": "17:00"
+      }
+    ],
+    "market_summary_ko": "미국 인플레이션 경계감에도 테크 모멘텀이 지수를 끌어올렸고, 아시아 세션에서는 삼성전자 CXL 모멘텀에 KOSPI가 다시 사상최고를 갈아엎었다. Fed 인하 vs BOJ 인상 디버전스가 달러 강세를 떠받치는 가운데, 다음 분기점은 5/21 NVDA 실적이다.",
+    "risk_sentiment": "RISK-ON"
+  }
+}
