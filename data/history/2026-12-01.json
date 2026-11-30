@@ -1,0 +1,451 @@
+{
+  "as_of_kst": "2026-12-01 05:27 KST",
+  "as_of_date": "2026-12-01",
+  "as_of_weekday": "TUE",
+  "build_unix": 1796070441,
+  "indexes": {
+    "sp500": {
+      "key": "sp500",
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "region": "USA",
+      "kind": "broad",
+      "price": 7354.92,
+      "change": 57.43,
+      "change_pct": 0.79,
+      "spark": [
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7354.92
+      ],
+      "as_of": "2026-11-30"
+    },
+    "nasdaq": {
+      "key": "nasdaq",
+      "symbol": "^IXIC",
+      "name": "NASDAQ Composite",
+      "region": "USA",
+      "kind": "tech",
+      "price": 24453.67,
+      "change": 324.17,
+      "change_pct": 1.34,
+      "spark": [
+        24089.56,
+        23733.54,
+        23585.8,
+        24129.5,
+        24453.67
+      ],
+      "as_of": "2026-11-30"
+    },
+    "dow": {
+      "key": "dow",
+      "symbol": "^DJI",
+      "name": "Dow Jones 30",
+      "region": "USA",
+      "kind": "value",
+      "price": 50967.63,
+      "change": 192.69,
+      "change_pct": 0.38,
+      "spark": [
+        49595.31,
+        50018.7,
+        50182.95,
+        50774.94,
+        50967.63
+      ],
+      "as_of": "2026-11-30"
+    },
+    "kospi": {
+      "key": "kospi",
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "region": "KOREA",
+      "kind": "broad",
+      "price": 4915.68,
+      "change": 204.47,
+      "change_pct": 4.34,
+      "spark": [
+        4708.54,
+        5006.03,
+        4697.51,
+        4711.21,
+        4915.68
+      ],
+      "as_of": "2026-11-27"
+    },
+    "nikkei": {
+      "key": "nikkei",
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "region": "JAPAN",
+      "kind": "broad",
+      "price": 58711.11,
+      "change": 1211.95,
+      "change_pct": 2.11,
+      "spark": [
+        56436.65,
+        58644.63,
+        57011.62,
+        57499.16,
+        58711.11
+      ],
+      "as_of": "2026-11-30"
+    },
+    "hangseng": {
+      "key": "hangseng",
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "region": "HONG KONG",
+      "kind": "broad",
+      "price": 22694.77,
+      "change": 467.89,
+      "change_pct": 2.11,
+      "spark": [
+        22383.74,
+        22219.65,
+        21966.01,
+        22226.88,
+        22694.77
+      ],
+      "as_of": "2026-11-30"
+    },
+    "ftse": {
+      "key": "ftse",
+      "symbol": "^FTSE",
+      "name": "FTSE 100",
+      "region": "UK",
+      "kind": "broad",
+      "price": 10695.16,
+      "change": -3.64,
+      "change_pct": -0.03,
+      "spark": [
+        10467.1,
+        10426.9,
+        10609.3,
+        10698.8,
+        10695.16
+      ],
+      "as_of": "2026-11-30"
+    },
+    "dax": {
+      "key": "dax",
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "region": "GERMANY",
+      "kind": "broad",
+      "price": 25373.68,
+      "change": -67.56,
+      "change_pct": -0.27,
+      "spark": [
+        25017.81,
+        24702.13,
+        25215.52,
+        25441.24,
+        25373.68
+      ],
+      "as_of": "2026-11-30"
+    }
+  },
+  "fx": {
+    "USDKRW": {
+      "key": "USDKRW",
+      "pair": "USD/KRW",
+      "rate": 1325.05,
+      "kind": "direct"
+    },
+    "USDJPY": {
+      "key": "USDJPY",
+      "pair": "USD/JPY",
+      "rate": 159.52,
+      "kind": "direct"
+    },
+    "EURUSD": {
+      "key": "EURUSD",
+      "pair": "EUR/USD",
+      "rate": 1.0891,
+      "kind": "inverse"
+    },
+    "USDCNY": {
+      "key": "USDCNY",
+      "pair": "USD/CNY",
+      "rate": 6.6517,
+      "kind": "direct"
+    },
+    "DXY": {
+      "key": "DXY",
+      "pair": "DXY",
+      "rate": 104.41,
+      "change": 0.4,
+      "change_pct": 0.38,
+      "kind": "index"
+    }
+  },
+  "commodities": {
+    "wti": {
+      "key": "wti",
+      "symbol": "CL=F",
+      "name": "WTI Crude",
+      "unit": "$",
+      "price": 82.82,
+      "change": -0.26,
+      "change_pct": -0.31
+    },
+    "gold": {
+      "key": "gold",
+      "symbol": "GC=F",
+      "name": "Gold",
+      "unit": "$",
+      "price": 3655.6,
+      "change": 16.0,
+      "change_pct": 0.44
+    },
+    "btc": {
+      "key": "btc",
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "unit": "$",
+      "price": 57943.05,
+      "change": -2016.43,
+      "change_pct": -3.36
+    },
+    "ust10y": {
+      "key": "ust10y",
+      "symbol": "^TNX",
+      "name": "10Y UST Yield",
+      "unit": "%",
+      "price": 4.92,
+      "change": -0.01,
+      "change_pct": -0.26
+    },
+    "vix": {
+      "key": "vix",
+      "symbol": "^VIX",
+      "name": "VIX",
+      "unit": "",
+      "price": 22.13,
+      "change": -1.68,
+      "change_pct": -7.06
+    }
+  },
+  "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "This tech ETF could be poised for a comeback. How to trade it",
+      "url": "https://www.cnbc.com/2026/11/30/this-tech-etf-could-be-poised-for-a-comeback-how-to-trade-it.html",
+      "published": "Mon, 30 Nov 2026 18:08:44 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+      "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "published": "Mon, 30 Nov 2026 17:37:30 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This chip stock could grow revenue to $90 billion by 2031. I'm buying it on sale",
+      "url": "https://www.cnbc.com/2026/11/30/this-chip-stock-could-grow-revenue-to-90-billion-by-2031-im-buying-it-on-sale.html",
+      "published": "Mon, 30 Nov 2026 16:48:45 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This boring staples stock is breaking out. TD Cowen says keep buying",
+      "url": "https://www.cnbc.com/2026/11/30/this-boring-staple-stock-is-breaking-out-td-cowen-says-keep-buying.html",
+      "published": "Mon, 30 Nov 2026 15:39:25 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Josh Brown highlights two stocks on his list that have weathered the November market storm",
+      "url": "https://www.cnbc.com/2026/11/30/wr-berkley-metlife-stocks-november-selloff.html",
+      "published": "Mon, 30 Nov 2026 16:00:02 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
+      "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+      "published": "Mon, 30 Nov 2026 13:21:54 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Bond traders are betting on more Fed rate hikes beyond December",
+      "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 20:03:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
+      "url": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 19:47:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 19:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
+      "url": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 19:19:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "This biotech’s stock rocketed 86% after lung-cancer drug outperforms Merck’s Keytruda",
+      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 19:05:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Bloom Energy’s stock could more than double from here, this analyst says",
+      "url": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
+      "published": "Mon, 30 Nov 2026 18:24:00 GMT"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Exclusive-Russian cargo ship possibly sank off Egypt’s coast, three sources say",
+      "url": "https://www.investing.com/news/commodities-news/exclusiverussian-cargo-ship-possibly-sank-off-egypts-coast-three-sources-say-5056618",
+      "published": "2026-11-30 20:12:31"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "US issues advisory saying China is riskier for business",
+      "url": "https://www.investing.com/news/economic-indicators/us-issues-advisory-saying-china-is-riskier-for-business-5056654",
+      "published": "2026-11-30 20:12:18"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Azenta at Evercore ISI HealthCONx: turnaround gains traction",
+      "url": "https://www.investing.com/news/transcripts/azenta-at-evercore-isi-healthconx-turnaround-gains-traction-93CH-5056653",
+      "published": "2026-11-30 20:11:49"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Mizuho names top chemicals stocks",
+      "url": "https://www.investing.com/news/stock-market-news/mizuho-names-top-chemicals-stocks-5056649",
+      "published": "2026-11-30 20:09:42"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Damora at Evercore ISI HealthCONx: mutant CALR push gains pace",
+      "url": "https://www.investing.com/news/transcripts/damora-at-evercore-isi-healthconx-mutant-calr-push-gains-pace-93CH-5056646",
+      "published": "2026-11-30 20:05:58"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "BridgeBio at Evercore ISI HealthCONx: multi-launch push builds",
+      "url": "https://www.investing.com/news/transcripts/bridgebio-at-evercore-isi-healthconx-multilaunch-push-builds-93CH-5056645",
+      "published": "2026-11-30 20:04:29"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping Surges",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+      "published": "Mon, 30 Nov 2026 13:10:50 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Test Your ETF Knowledge In Our IQ Test",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/test-your-etf-knowledge-in-our-iq-test-video",
+      "published": "Mon, 30 Nov 2026 20:16:52 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "American Dream Bondholders to Get 37% of Interest Due Dec. 1",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/american-dream-bondholders-to-get-37-of-interest-due-on-nj-mall",
+      "published": "Mon, 30 Nov 2026 18:39:39 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "A Play For Samsung’s Ecosystem: xETFs’ Wu",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/a-play-for-samsung-s-ecosystem-xetfs-wu-video",
+      "published": "Mon, 30 Nov 2026 20:14:34 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "US Gasoline Demand Dipped During Peak Driving Season, EIA Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-gasoline-demand-dipped-during-peak-driving-season-eia-says",
+      "published": "Mon, 30 Nov 2026 20:12:41 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Machado Proposes Venezuela Oil Law to Spur Investment Boom",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/venezuela-s-machado-plans-new-oil-law-to-unleash-investment-boom",
+      "published": "Mon, 30 Nov 2026 15:40:19 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "US tech stocks rise at end of bruising month",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 17:38:06 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "The US financial system needs updating for the AI revolution",
+      "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+      "published": "Mon, 30 Nov 2026 17:04:52 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Scottish Mortgage warns of ‘fraudulent’ liquidation notice",
+      "url": "https://www.ft.com/content/4e7885bb-3076-4d5c-b822-a2306ccab97c?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 16:57:21 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+      "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 14:53:05 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Eni to build world’s largest floating LNG project in race to diversify supplies",
+      "url": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 14:06:07 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Iran’s currency falls to record low",
+      "url": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
+      "published": "Mon, 30 Nov 2026 13:19:59 GMT"
+    }
+  ],
+  "summary": {
+    "headlines": [
+      {
+        "title_ko": "美 CPI 서프라이즈에도 S&P 500·나스닥 사상최고 마감, 테크가 견인",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/05/13/stock-market-today.html",
+        "time_label": "23:00"
+      },
+      {
+        "title_ko": "연준, 인플레 둔화 흐름 속 추가 인하 경로 유지 관측",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/markets/us/fed-rate-cut-2026/",
+        "time_label": "21:30"
+      },
+      {
+        "title_ko": "삼성전자 CXL 메모리 양산 발표에 KOSPI 7,844 사상최고",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-05-14/kospi-record",
+        "time_label": "15:30"
+      },
+      {
+        "title_ko": "BOJ, 임금·물가 사이클 강화 시 추가 정상화 가능 시사",
+        "source": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/announcements/2026/",
+        "time_label": "10:00"
+      },
+      {
+        "title_ko": "英 1Q GDP 컨센서스 부합, 스타머 정치 리스크는 여전",
+        "source": "FT",
+        "url": "https://www.ft.com/content/uk-gdp-2026q1",
+        "time_label": "17:00"
+      }
+    ],
+    "market_summary_ko": "미국 인플레이션 경계감에도 테크 모멘텀이 지수를 끌어올렸고, 아시아 세션에서는 삼성전자 CXL 모멘텀에 KOSPI가 다시 사상최고를 갈아엎었다. Fed 인하 vs BOJ 인상 디버전스가 달러 강세를 떠받치는 가운데, 다음 분기점은 5/21 NVDA 실적이다.",
+    "risk_sentiment": "RISK-ON"
+  }
+}
