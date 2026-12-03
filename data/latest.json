@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-03 01:55 KST",
+  "as_of_kst": "2026-12-03 18:18 KST",
   "as_of_date": "2026-12-03",
   "as_of_weekday": "THU",
-  "build_unix": 1796230542,
+  "build_unix": 1796289536,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -10,15 +10,15 @@
       "name": "S&P 500",
       "region": "USA",
       "kind": "broad",
-      "price": 7405.16,
-      "change": 0.96,
-      "change_pct": 0.01,
+      "price": 7401.26,
+      "change": -2.94,
+      "change_pct": -0.04,
       "spark": [
         7182.78,
         7297.49,
         7344.73,
         7404.2,
-        7405.16
+        7401.26
       ],
       "as_of": "2026-12-02"
     },
@@ -28,15 +28,15 @@
       "name": "NASDAQ Composite",
       "region": "USA",
       "kind": "tech",
-      "price": 24655.24,
-      "change": -144.81,
-      "change_pct": -0.58,
+      "price": 24689.01,
+      "change": -111.04,
+      "change_pct": -0.45,
       "spark": [
         23585.8,
         24129.5,
         24479.21,
         24800.05,
-        24655.24
+        24689.01
       ],
       "as_of": "2026-12-02"
     },
@@ -46,15 +46,15 @@
       "name": "Dow Jones 30",
       "region": "USA",
       "kind": "value",
-      "price": 51310.55,
-      "change": 375.22,
-      "change_pct": 0.74,
+      "price": 51257.32,
+      "change": 321.99,
+      "change_pct": 0.63,
       "spark": [
         50182.95,
         50774.94,
         50823.73,
         50935.33,
-        51310.55
+        51257.32
       ],
       "as_of": "2026-12-02"
     },
@@ -64,17 +64,17 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21,
+      "price": 5518.27,
+      "change": 169.41,
+      "change_pct": 3.17,
       "spark": [
-        4697.51,
-        4711.21,
         4915.68,
         5221.17,
-        5284.58
+        5284.58,
+        5348.86,
+        5518.27
       ],
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     "nikkei": {
       "key": "nikkei",
@@ -82,17 +82,17 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 60355.85,
-      "change": 285.1,
-      "change_pct": 0.47,
+      "price": 61609.9,
+      "change": 977.17,
+      "change_pct": 1.61,
       "spark": [
-        57011.62,
-        57499.16,
         58711.11,
         60070.75,
-        60355.85
+        60355.85,
+        60632.73,
+        61609.9
       ],
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     "hangseng": {
       "key": "hangseng",
@@ -100,17 +100,17 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22800.89,
-      "change": -101.54,
-      "change_pct": -0.44,
+      "price": 22536.62,
+      "change": -126.73,
+      "change_pct": -0.56,
       "spark": [
-        21966.01,
-        22226.88,
         22694.77,
         22902.43,
-        22800.89
+        22800.89,
+        22663.35,
+        22536.62
       ],
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     "ftse": {
       "key": "ftse",
@@ -118,17 +118,17 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10924.1,
-      "change": 138.7,
-      "change_pct": 1.29,
+      "price": 10956.54,
+      "change": 32.44,
+      "change_pct": 0.3,
       "spark": [
-        10609.3,
         10698.8,
         10695.2,
         10785.4,
-        10924.1
+        10924.1,
+        10956.54
       ],
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     },
     "dax": {
       "key": "dax",
@@ -136,50 +136,50 @@
       "name": "DAX",
       "region": "GERMANY",
       "kind": "broad",
-      "price": 25801.24,
-      "change": 242.44,
-      "change_pct": 0.95,
+      "price": 25893.9,
+      "change": 92.66,
+      "change_pct": 0.36,
       "spark": [
-        25215.52,
         25441.24,
         25373.68,
         25558.8,
-        25801.24
+        25801.24,
+        25893.9
       ],
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-03"
     }
   },
   "fx": {
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1325.84,
+      "rate": 1321.36,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 160.95,
+      "rate": 160.73,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0838,
+      "rate": 1.0819,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6496,
+      "rate": 6.6589,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 104.84,
-      "change": 0.12,
-      "change_pct": 0.11,
+      "rate": 105.08,
+      "change": 0.24,
+      "change_pct": 0.23,
       "kind": "index"
     }
   },
@@ -189,48 +189,72 @@
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "$",
-      "price": 86.74,
-      "change": 0.33,
-      "change_pct": 0.38
+      "price": 86.36,
+      "change": -0.63,
+      "change_pct": -0.72
     },
     "gold": {
       "key": "gold",
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3668.3,
-      "change": 40.6,
-      "change_pct": 1.12
+      "price": 3679.4,
+      "change": -0.1,
+      "change_pct": -0.0
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 59759.71,
-      "change": 138.13,
-      "change_pct": 0.23
+      "price": 55649.23,
+      "change": -3218.76,
+      "change_pct": -5.47
     },
     "ust10y": {
       "key": "ust10y",
       "symbol": "^TNX",
       "name": "10Y UST Yield",
       "unit": "%",
-      "price": 5.07,
+      "price": 5.08,
       "change": 0.02,
-      "change_pct": 0.36
+      "change_pct": 0.44
     },
     "vix": {
       "key": "vix",
       "symbol": "^VIX",
       "name": "VIX",
       "unit": "",
-      "price": 18.84,
-      "change": -0.42,
-      "change_pct": -2.18
+      "price": 19.03,
+      "change": 0.65,
+      "change_pct": 3.54
     }
   },
   "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "url": "https://www.cnbc.com/2026/12/02/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "published": "Thu, 03 Dec 2026 00:46:33 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "I’m uncomfortable with this market. Three stocks that can weather the turmoil",
+      "url": "https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html",
+      "published": "Wed, 02 Dec 2026 19:29:56 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "published": "Wed, 02 Dec 2026 22:36:39 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
+      "url": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
+      "published": "Wed, 02 Dec 2026 20:06:40 GMT"
+    },
     {
       "source": "CNBC Markets",
       "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
@@ -241,175 +265,151 @@
       "source": "CNBC Markets",
       "title": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
       "url": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
-      "published": "Wed, 02 Dec 2026 16:31:07 GMT"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Here are Wednesday's biggest analyst calls: SpaceX, Nvidia, Broadcom, Amgen, Phillips 66, Alphabet & more",
-      "url": "https://www.cnbc.com/2026/12/02/big-wednesday-analyst-calls-like-spacex.html",
-      "published": "Wed, 02 Dec 2026 13:22:36 GMT"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "This biotech stock has rallied in 2026. Wells Fargo says it has more room to run",
-      "url": "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html",
-      "published": "Wed, 02 Dec 2026 12:08:36 GMT"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "published": "Wed, 02 Dec 2026 01:10:27 GMT"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
-      "url": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html",
-      "published": "Tue, 01 Dec 2026 19:05:09 GMT"
+      "published": "Wed, 02 Dec 2026 23:00:05 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
-      "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
-      "published": "Wed, 02 Dec 2026 16:46:00 GMT"
+      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+      "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 05:01:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-      "published": "Wed, 02 Dec 2026 16:31:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "Wed, 02 Dec 2026 16:15:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
-      "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
-      "published": "Wed, 02 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
-      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-      "published": "Wed, 02 Dec 2026 15:30:00 GMT"
+      "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
+      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 04:36:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "published": "Wed, 02 Dec 2026 15:15:00 GMT"
+      "published": "Thu, 03 Dec 2026 03:45:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 03:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 01:06:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 01:05:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT",
-      "url": "https://www.investing.com/news/stock-market-news/former-google-chief-scientist-jeff-dean-raises-12-billion-for-ai-startup--ft-5062143",
-      "published": "2026-12-02 16:44:39"
+      "title": "Why is American Eagle Outfitters stock tumbling today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-american-eagle-outfitters-stock-tumbling-today-93CH-5063734",
+      "published": "2026-12-03 09:14:40"
     },
     {
       "source": "Investing.com News",
-      "title": "Trump to sign energy permitting bill on Thursday, White House official says",
-      "url": "https://www.investing.com/news/commodities-news/trump-to-sign-energy-permitting-bill-on-thursday-white-house-official-says-5062011",
-      "published": "2026-12-02 16:43:10"
+      "title": "Biohaven closes $400M Kv7 platform deal with SK Biopharma",
+      "url": "https://www.investing.com/news/company-news/biohaven-closes-400m-kv7-platform-deal-with-sk-biopharma-93CH-5063733",
+      "published": "2026-12-03 09:12:35"
     },
     {
       "source": "Investing.com News",
-      "title": "L3Harris refuses to turn over logs from November ground stop issue, US says",
-      "url": "https://www.investing.com/news/stock-market-news/l3harris-refuses-to-turn-over-logs-from-november-ground-stop-issue-us-says-5062142",
-      "published": "2026-12-02 16:42:38"
+      "title": "Ford to end car production in Germany after nearly a century",
+      "url": "https://www.investing.com/news/stock-market-news/ford-to-end-car-production-in-germany-after-nearly-a-century-5061935",
+      "published": "2026-12-03 09:12:21"
     },
     {
       "source": "Investing.com News",
-      "title": "Analysis-Buffett’s long-term investing style more relevant now than ever",
-      "url": "https://www.investing.com/news/stock-market-news/analysisbuffetts-longterm-investing-style-more-relevant-now-than-ever-5060827",
-      "published": "2026-12-02 16:42:22"
+      "title": "Why is Five Below stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-five-below-stock-surging-today-93CH-5063732",
+      "published": "2026-12-03 09:12:07"
     },
     {
       "source": "Investing.com News",
-      "title": "Electrify Collective to buy C$4.3M stake in Illumisoft Lighting",
-      "url": "https://www.investing.com/news/company-news/electrify-collective-to-buy-c43m-stake-in-illumisoft-lighting-93CH-5062140",
-      "published": "2026-12-02 16:40:33"
+      "title": "Why is Salesforce stock sliding today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-salesforce-stock-sliding-today-93CH-5063731",
+      "published": "2026-12-03 09:11:38"
     },
     {
       "source": "Investing.com News",
-      "title": "CSX at UBS conference: productivity push, pricing gains ahead",
-      "url": "https://www.investing.com/news/transcripts/csx-at-ubs-conference-productivity-push-pricing-gains-ahead-93CH-5062139",
-      "published": "2026-12-02 16:40:32"
+      "title": "Why is Blue Bird stock plunging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-blue-bird-stock-plunging-today-93CH-5063709",
+      "published": "2026-12-03 09:08:56"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Money-Market Assets Rise to Record $8.5 Trillion, Crane Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-money-market-assets-rise-to-record-8-52-trillion-crane-says",
-      "published": "Wed, 02 Dec 2026 15:30:34 GMT"
+      "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
+      "published": "Thu, 03 Dec 2026 03:33:39 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Gitlab Rises on Earnings; Okta Falls on Outlook | Stock Movers",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/gitlab-rises-on-earnings-okta-falls-on-outlook-video",
-      "published": "Wed, 02 Dec 2026 16:47:09 GMT"
+      "title": "Norinchukin, ORIX on Japan’s New Rate Regime",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/norinchukin-orix-on-japan-s-new-rate-regime-video",
+      "published": "Thu, 03 Dec 2026 08:38:31 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Nasdaq 100 Falls as Scrutiny on Nvidia’s Huang Hurts Tech Names",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss",
-      "published": "Wed, 02 Dec 2026 12:41:47 GMT"
+      "title": "Ezra Klein on AI, Infrastructure and Abundance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance",
+      "published": "Thu, 03 Dec 2026 09:00:02 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Russian Diesel Cargo Is Speeding Away From US After Aborting New York Journey",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/russian-diesel-cargo-is-speeding-away-from-us-after-aborting-new-york-journey",
-      "published": "Tue, 01 Dec 2026 17:10:51 GMT"
+      "title": "Odd Lots: Ezra Klein on Bottlenecks and the AI Boom (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-03/odd-lots-ezra-klein-on-bottlenecks-and-the-ai-boom-podcast",
+      "published": "Thu, 03 Dec 2026 09:00:00 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Travolta Says New Movie 1963 About JFK Assassination Is 'Dark'",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/travolta-says-new-movie-1963-is-dark-video",
-      "published": "Wed, 02 Dec 2026 16:38:17 GMT"
+      "title": "Hungary’s Bonds Close In on Czech as Investors Bet on Euro Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path",
+      "published": "Thu, 03 Dec 2026 08:55:03 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "John Travolta Recalls 'Fairy Tale' Dance With Diana",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/john-travolta-recalls-fairy-tale-dance-with-diana-video",
-      "published": "Wed, 02 Dec 2026 16:34:22 GMT"
+      "title": "US Stocks Slip Before Huang’s Return to Congress: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+      "published": "Wed, 02 Dec 2026 22:03:46 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "US tech stocks fall after Huang’s testimony in Washington",
-      "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 14:32:41 GMT"
+      "title": "Can AI crack encryption?",
+      "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+      "published": "Thu, 03 Dec 2026 09:14:25 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "How did Warren Buffett stack up against the world’s mightiest hedge funds?",
-      "url": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
-      "published": "Wed, 02 Dec 2026 13:00:32 GMT"
+      "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
+      "url": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
+      "published": "Thu, 03 Dec 2026 07:30:37 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Lack of AI stocks helps London’s FTSE 100 outpace Wall Street",
-      "url": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 11:56:08 GMT"
+      "title": "The Buffett exception",
+      "url": "https://www.ft.com/content/bb43ecc2-1db4-41f0-a693-283858236889?syn-25a6b1a6=1",
+      "published": "Thu, 03 Dec 2026 06:30:04 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Warren Buffett, America’s legendary investor, dies at 96",
-      "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 11:11:38 GMT"
+      "title": "UK pension funds’ exposure to British stocks falls to record low",
+      "url": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2",
+      "published": "Thu, 03 Dec 2026 05:00:15 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
-      "url": "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 11:00:57 GMT"
+      "title": "Your stodgy bond fund may be turning into a bet on AI",
+      "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
+      "published": "Thu, 03 Dec 2026 05:00:05 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "How tight are US financial conditions, actually?",
-      "url": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4?syn-25a6b1a6=1",
-      "published": "Wed, 02 Dec 2026 06:30:01 GMT"
+      "title": "Shipowners resort to double oil transfers to evade Iranian threats",
+      "url": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
+      "published": "Thu, 03 Dec 2026 05:00:05 GMT"
     }
   ],
   "summary": {
