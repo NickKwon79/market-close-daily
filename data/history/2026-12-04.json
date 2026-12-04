@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-04 06:04 KST",
+  "as_of_kst": "2026-12-04 19:44 KST",
   "as_of_date": "2026-12-04",
   "as_of_weekday": "FRI",
-  "build_unix": 1796331890,
+  "build_unix": 1796381051,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -64,17 +64,17 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5348.86,
-      "change": 64.28,
-      "change_pct": 1.22,
+      "price": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01,
       "spark": [
-        4711.21,
-        4915.68,
         5221.17,
         5284.58,
-        5348.86
+        5348.86,
+        5518.27,
+        5241.55
       ],
-      "as_of": "2026-12-02"
+      "as_of": "2026-12-04"
     },
     "nikkei": {
       "key": "nikkei",
@@ -82,17 +82,17 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 60632.73,
-      "change": 276.88,
-      "change_pct": 0.46,
+      "price": 59944.73,
+      "change": -1665.17,
+      "change_pct": -2.7,
       "spark": [
-        57499.16,
-        58711.11,
         60070.75,
         60355.85,
-        60632.73
+        60632.73,
+        61609.9,
+        59944.73
       ],
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "hangseng": {
       "key": "hangseng",
@@ -100,17 +100,17 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22663.35,
-      "change": -137.54,
-      "change_pct": -0.6,
+      "price": 22272.52,
+      "change": -264.1,
+      "change_pct": -1.17,
       "spark": [
-        22226.88,
-        22694.77,
         22902.43,
         22800.89,
-        22663.35
+        22663.35,
+        22536.62,
+        22272.52
       ],
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "ftse": {
       "key": "ftse",
@@ -118,17 +118,17 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10926.52,
-      "change": 2.42,
-      "change_pct": 0.02,
+      "price": 10974.7,
+      "change": 48.2,
+      "change_pct": 0.44,
       "spark": [
-        10698.8,
         10695.2,
         10785.4,
         10924.1,
-        10926.52
+        10926.5,
+        10974.7
       ],
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "dax": {
       "key": "dax",
@@ -136,50 +136,50 @@
       "name": "DAX",
       "region": "GERMANY",
       "kind": "broad",
-      "price": 25812.68,
-      "change": 11.44,
-      "change_pct": 0.04,
+      "price": 25872.75,
+      "change": 60.07,
+      "change_pct": 0.23,
       "spark": [
-        25441.24,
         25373.68,
         25558.8,
         25801.24,
-        25812.68
+        25812.68,
+        25872.75
       ],
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     }
   },
   "fx": {
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1318.05,
+      "rate": 1322.42,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 160.86,
+      "rate": 161.06,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0819,
+      "rate": 1.0797,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.66,
+      "rate": 6.6583,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 105.07,
-      "change": 0.23,
-      "change_pct": 0.22,
+      "rate": 105.24,
+      "change": 0.2,
+      "change_pct": 0.19,
       "kind": "index"
     }
   },
@@ -189,27 +189,27 @@
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "$",
-      "price": 84.18,
-      "change": -2.81,
-      "change_pct": -3.23
+      "price": 82.56,
+      "change": -1.8,
+      "change_pct": -2.13
     },
     "gold": {
       "key": "gold",
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3765.4,
-      "change": 85.9,
-      "change_pct": 2.33
+      "price": 3669.7,
+      "change": -101.2,
+      "change_pct": -2.68
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 52229.4,
-      "change": -6638.59,
-      "change_pct": -11.28
+      "price": 51479.06,
+      "change": -1281.83,
+      "change_pct": -2.43
     },
     "ust10y": {
       "key": "ust10y",
@@ -217,17 +217,17 @@
       "name": "10Y UST Yield",
       "unit": "%",
       "price": 5.08,
-      "change": -0.0,
-      "change_pct": -0.0
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "vix": {
       "key": "vix",
       "symbol": "^VIX",
       "name": "VIX",
       "unit": "",
-      "price": 18.6,
-      "change": 0.22,
-      "change_pct": 1.2
+      "price": 20.54,
+      "change": 2.08,
+      "change_pct": 11.27
     }
   },
   "headlines_raw": [
@@ -269,147 +269,147 @@
     },
     {
       "source": "MarketWatch Top",
-      "title": "How Warren Buffett’s stock-selection strategy can live forever",
-      "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 20:36:00 GMT"
+      "title": "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health",
+      "url": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 09:58:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-      "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 20:32:00 GMT"
+      "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 08:11:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-      "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 19:57:00 GMT"
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 02:34:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 01:45:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 01:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
       "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 19:57:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
-      "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 19:44:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 19:30:00 GMT"
+      "published": "Fri, 04 Dec 2026 00:17:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
-      "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084",
-      "published": "2026-12-03 20:42:34"
+      "title": "Dollar extends seven-day tear toward best week since May",
+      "url": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
+      "published": "2026-12-04 10:35:04"
     },
     {
       "source": "Investing.com News",
-      "title": "Verdera Energy at precious metals & critical minerals virtual conference: data edge",
-      "url": "https://www.investing.com/news/transcripts/verdera-energy-at-precious-metals--critical-minerals-virtual-conference-data-edge-93CH-5065354",
-      "published": "2026-12-03 20:40:47"
+      "title": "Why is NVIDIA stock sliding today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5066810",
+      "published": "2026-12-04 10:33:30"
     },
     {
       "source": "Investing.com News",
-      "title": "American Healthcare REIT stock hits all-time high at 60.69 USD",
-      "url": "https://www.investing.com/news/company-news/american-healthcare-reit-stock-hits-alltime-high-at-6069-usd-93CH-5065352",
-      "published": "2026-12-03 20:38:08"
+      "title": "Why is CoreWeave stock sliding today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5066809",
+      "published": "2026-12-04 10:32:37"
     },
     {
       "source": "Investing.com News",
-      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-      "url": "https://www.investing.com/news/economy-news/us-senators-to-grill-nvidia-ceo-jensen-huang-over-china-in-first-public-hearing-5063876",
-      "published": "2026-12-03 20:36:20"
+      "title": "UroGen Pharma stock backed by Oppenheimer after rival drug updates",
+      "url": "https://www.investing.com/news/analyst-ratings/urogen-pharma-stock-backed-by-oppenheimer-after-rival-drug-updates-93CH-5066796",
+      "published": "2026-12-04 10:30:54"
     },
     {
       "source": "Investing.com News",
-      "title": "Jefferies names top steel stocks",
-      "url": "https://www.investing.com/news/stock-market-news/jefferies-names-top-steel-stocks-5065347",
-      "published": "2026-12-03 20:32:32"
+      "title": "India stocks higher at close of trade; Nifty 50 up 0.20%",
+      "url": "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-020-5066788",
+      "published": "2026-12-04 10:30:06"
     },
     {
       "source": "Investing.com News",
-      "title": "OFG Bancorp executive sells $382,000 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/ofg-bancorp-executive-sells-382000-in-common-stock-93CH-5065346",
-      "published": "2026-12-03 20:31:02"
+      "title": "Why is Broadcom stock sliding today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5066787",
+      "published": "2026-12-04 10:29:36"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Latest Oil Market News and Analysis for Dec. 3",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
-      "published": "Wed, 02 Dec 2026 23:03:31 GMT"
+      "title": "Brasília em Off",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/brasilia-em-off-video",
+      "published": "Fri, 04 Dec 2026 10:26:49 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
-      "published": "Wed, 02 Dec 2026 22:03:46 GMT"
+      "title": "Traders Eye Jobs Data as Test for Rate Volatility, Fed Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
+      "published": "Fri, 04 Dec 2026 00:21:01 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nz-is-on-sale-as-weak-kiwi-widens-rural-urban-economic-split",
-      "published": "Thu, 03 Dec 2026 19:54:25 GMT"
+      "title": "How 23/5 Stock Market Trading Could Reshape Financial Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/how-23-5-stock-market-trading-could-reshape-financial-markets",
+      "published": "Fri, 04 Dec 2026 10:00:27 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Here’s What BlackRock Wants Its First ETIFs to Look Like",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/here-s-what-blackrock-wants-its-first-etifs-to-look-like",
-      "published": "Thu, 03 Dec 2026 19:49:11 GMT"
+      "title": "Bridgewater China Mulls New Tools as Macro Funds Post Losses",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses",
+      "published": "Fri, 04 Dec 2026 09:57:53 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/kalshi-delays-cpi-futures-launch-as-it-seeks-more-institutions",
-      "published": "Thu, 03 Dec 2026 19:33:40 GMT"
+      "title": "The Mishal Husain Show: Brand’s Trial Reveals Lack Of Progress Since MeToo",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/brand-s-trial-reveals-lack-of-progress-since-metoo-video",
+      "published": "Fri, 04 Dec 2026 09:55:19 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "It’s Time to Send Us Your Questions",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/it-s-time-to-send-us-your-questions",
-      "published": "Thu, 03 Dec 2026 19:29:58 GMT"
+      "title": "European Stocks Steady as OpenAI Slowdown Hits Tech Sentiment",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+      "published": "Fri, 04 Dec 2026 08:11:02 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
-      "url": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 19:01:11 GMT"
+      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 09:47:31 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "French government bonds rally on Lisnard polling surge",
-      "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 17:48:27 GMT"
+      "title": "Wall Street set to open lower after new AI fears spook investors",
+      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 09:35:48 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-      "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 17:08:20 GMT"
+      "title": "Anthropic to join Nasdaq 100 on December 21",
+      "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+      "published": "Fri, 04 Dec 2026 08:03:12 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Nick Train’s trust delivers worst performance in 26 years",
-      "url": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 15:42:45 GMT"
+      "title": "Indonesia and MSCI",
+      "url": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 06:30:03 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "How much of US power demand is actually real?",
-      "url": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 12:00:07 GMT"
+      "title": "Gold Fields goes against the commodity M&A rule book",
+      "url": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 05:00:13 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Can AI crack encryption?",
-      "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-      "published": "Thu, 03 Dec 2026 11:55:16 GMT"
+      "title": "Gold has taken a turn for the weird",
+      "url": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
+      "published": "Fri, 04 Dec 2026 05:00:13 GMT"
     }
   ],
   "summary": {
