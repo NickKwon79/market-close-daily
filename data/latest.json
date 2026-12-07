@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-06 11:32 KST",
-  "as_of_date": "2026-12-06",
-  "as_of_weekday": "SUN",
-  "build_unix": 1796524339,
+  "as_of_kst": "2026-12-07 11:45 KST",
+  "as_of_date": "2026-12-07",
+  "as_of_weekday": "MON",
+  "build_unix": 1796611529,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -64,17 +64,17 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01,
+      "price": 5281.02,
+      "change": 39.47,
+      "change_pct": 0.75,
       "spark": [
-        5221.17,
         5284.58,
         5348.86,
         5518.27,
-        5241.55
+        5241.55,
+        5281.02
       ],
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-07"
     },
     "nikkei": {
       "key": "nikkei",
@@ -82,17 +82,17 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 59944.73,
-      "change": -1665.17,
-      "change_pct": -2.7,
+      "price": 59918.48,
+      "change": -26.25,
+      "change_pct": -0.04,
       "spark": [
-        60070.75,
         60355.85,
         60632.73,
         61609.9,
-        59944.73
+        59944.73,
+        59918.48
       ],
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-07"
     },
     "hangseng": {
       "key": "hangseng",
@@ -100,17 +100,17 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22272.52,
-      "change": -264.1,
-      "change_pct": -1.17,
+      "price": 22308.35,
+      "change": 35.83,
+      "change_pct": 0.16,
       "spark": [
-        22902.43,
         22800.89,
         22663.35,
         22536.62,
-        22272.52
+        22272.52,
+        22308.35
       ],
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-07"
     },
     "ftse": {
       "key": "ftse",
@@ -153,33 +153,33 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1322.7,
+      "rate": 1316.21,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 160.93,
+      "rate": 160.91,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0813,
+      "rate": 1.082,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6548,
+      "rate": 6.6663,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 104.9,
-      "change": -0.14,
-      "change_pct": -0.13,
+      "rate": 105.04,
+      "change": 0.14,
+      "change_pct": 0.13,
       "kind": "index"
     }
   },
@@ -189,27 +189,27 @@
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "$",
-      "price": 83.15,
-      "change": -1.21,
-      "change_pct": -1.43
+      "price": 84.16,
+      "change": 1.01,
+      "change_pct": 1.21
     },
     "gold": {
       "key": "gold",
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3783.3,
-      "change": 12.4,
-      "change_pct": 0.33
+      "price": 3796.6,
+      "change": 13.3,
+      "change_pct": 0.35
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 43685.25,
-      "change": -1673.04,
-      "change_pct": -3.69
+      "price": 46906.83,
+      "change": 3888.49,
+      "change_pct": 9.04
     },
     "ust10y": {
       "key": "ust10y",
@@ -269,147 +269,147 @@
     },
     {
       "source": "MarketWatch Top",
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 22:00:00 GMT"
+      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 02:37:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "published": "Sun, 06 Dec 2026 23:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "Sun, 06 Dec 2026 23:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 20:00:00 GMT"
+      "published": "Sun, 06 Dec 2026 23:00:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 19:00:00 GMT"
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "published": "Sun, 06 Dec 2026 22:46:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 16:30:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 16:16:00 GMT"
+      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+      "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "published": "Sun, 06 Dec 2026 18:41:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Imperial Petroleum earnings beat by $0.57, revenue topped estimates",
-      "url": "https://www.investing.com/news/earnings/imperial-petroleum-earnings-beat-by-057-revenue-topped-estimates-5069379",
-      "published": "2026-12-06 02:11:29"
+      "title": "Bank of Singapore targets Taiwanese wealth boom with banker hires",
+      "url": "https://www.investing.com/news/stock-market-news/bank-of-singapore-targets-taiwanese-wealth-boom-with-banker-hires-5069861",
+      "published": "2026-12-07 02:43:01"
     },
     {
       "source": "Investing.com News",
-      "title": "China’s leading fund managers diversify beyond AI after sharp tech selloff",
-      "url": "https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
-      "published": "2026-12-06 01:43:35"
+      "title": "US stocks begin 23-hour trading in new era for Wall Street",
+      "url": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
+      "published": "2026-12-07 02:42:26"
     },
     {
       "source": "Investing.com News",
-      "title": "Pentagon seeks $45bn to replenish munitions as Hegseth pushes $1.5T budget",
-      "url": "https://www.investing.com/news/economy-news/pentagon-seeks-45bn-to-replenish-munitions-as-hegseth-pushes-15t-budget-5069368",
-      "published": "2026-12-06 01:07:21"
+      "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+      "url": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+      "published": "2026-12-07 02:36:53"
     },
     {
       "source": "Investing.com News",
-      "title": "Exodus Movement CFO sells $19,345 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/exodus-movement-cfo-sells-19345-in-common-stock-93CH-5069364",
-      "published": "2026-12-06 01:01:08"
+      "title": "Revenue at China military firms turns the corner after graft crackdown",
+      "url": "https://www.investing.com/news/stock-market-news/revenue-at-china-military-firms-turns-the-corner-after-corruption-crackdown-5069785",
+      "published": "2026-12-07 02:36:24"
     },
     {
       "source": "Investing.com News",
-      "title": "Matthews International officer sells $266,892 in stock",
-      "url": "https://www.investing.com/news/insider-trading-news/matthews-international-officer-sells-266892-in-stock-93CH-5069363",
-      "published": "2026-12-06 01:00:57"
+      "title": "Coca-Cola executive Henrique Braun sells $9.1M in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/cocacola-executive-henrique-braun-sells-91m-in-company-stock-93CH-5069859",
+      "published": "2026-12-07 02:31:02"
     },
     {
       "source": "Investing.com News",
-      "title": "Exodus Movement officer sells $1,465 in stock for taxes",
-      "url": "https://www.investing.com/news/insider-trading-news/exodus-movement-officer-sells-1465-in-stock-for-taxes-93CH-5069362",
-      "published": "2026-12-06 01:00:55"
+      "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
+      "url": "https://www.investing.com/news/stock-market-news/fbi-investigating-alice-huang-for-foreign-agent-violations-cbs-news-reports-5069847",
+      "published": "2026-12-07 02:12:25"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-      "published": "Sun, 06 Dec 2026 01:00:00 GMT"
+      "title": "India Private Banks Narrow Gap With State Lenders as Rates Rise",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/india-private-banks-narrow-gap-with-state-lenders-as-rates-rise",
+      "published": "Mon, 07 Dec 2026 02:38:01 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-      "published": "Sun, 06 Dec 2026 00:13:07 GMT"
+      "title": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+      "published": "Sun, 06 Dec 2026 22:12:43 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
-      "published": "Sun, 06 Dec 2026 00:00:00 GMT"
+      "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+      "published": "Sun, 06 Dec 2026 23:32:20 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
-      "published": "Sat, 05 Dec 2026 20:22:24 GMT"
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+      "published": "Mon, 07 Dec 2026 01:31:08 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
-      "published": "Sat, 05 Dec 2026 20:00:00 GMT"
+      "title": "Latest Oil Market News and Analysis for Dec. 7",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+      "published": "Sun, 06 Dec 2026 23:03:02 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
-      "published": "Sat, 05 Dec 2026 16:26:55 GMT"
+      "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+      "published": "Sun, 06 Dec 2026 23:00:00 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-      "published": "Sat, 05 Dec 2026 21:31:08 GMT"
+      "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
+      "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
+      "published": "Sun, 06 Dec 2026 12:00:07 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
-      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-      "published": "Sat, 05 Dec 2026 13:51:56 GMT"
+      "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+      "url": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
+      "published": "Sun, 06 Dec 2026 11:00:07 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "How Buffett’s outperformance peaked and faded",
-      "url": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
-      "published": "Sat, 05 Dec 2026 10:30:08 GMT"
+      "title": "Could Buffett have thrived in a post-American world?",
+      "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+      "published": "Sun, 06 Dec 2026 05:01:47 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "How long can investors continue to buy the dip?",
-      "url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1",
-      "published": "Sat, 05 Dec 2026 05:01:15 GMT"
+      "title": "Wall Street prepares to pull an all-nighter on stock trading",
+      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+      "published": "Sun, 06 Dec 2026 05:00:15 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Airtel Money shows London still has emerging-market pull",
-      "url": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
-      "published": "Sat, 05 Dec 2026 05:01:06 GMT"
+      "title": "The mighty dollar is back",
+      "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+      "published": "Sun, 06 Dec 2026 05:00:07 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Does the AI panic mean it’s time to stash cash under the mattress?",
-      "url": "https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1",
-      "published": "Sat, 05 Dec 2026 05:01:06 GMT"
+      "title": "Can France’s biggest private equity firm preserve its independence?",
+      "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+      "published": "Sun, 06 Dec 2026 05:00:07 GMT"
     }
   ],
   "summary": {
