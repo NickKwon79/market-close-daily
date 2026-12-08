@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-08 05:57 KST",
+  "as_of_kst": "2026-12-08 16:12 KST",
   "as_of_date": "2026-12-08",
   "as_of_weekday": "TUE",
-  "build_unix": 1796677024,
+  "build_unix": 1796713954,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -10,15 +10,15 @@
       "name": "S&P 500",
       "region": "USA",
       "kind": "broad",
-      "price": 7214.65,
-      "change": -82.42,
-      "change_pct": -1.13,
+      "price": 7222.54,
+      "change": -74.53,
+      "change_pct": -1.02,
       "spark": [
         7404.2,
         7401.26,
         7405.98,
         7297.07,
-        7214.65
+        7222.54
       ],
       "as_of": "2026-12-07"
     },
@@ -28,15 +28,15 @@
       "name": "NASDAQ Composite",
       "region": "USA",
       "kind": "tech",
-      "price": 23803.71,
-      "change": -383.06,
-      "change_pct": -1.58,
+      "price": 23826.04,
+      "change": -360.74,
+      "change_pct": -1.49,
       "spark": [
         24800.05,
         24689.01,
         24773.02,
         24186.78,
-        23803.71
+        23826.04
       ],
       "as_of": "2026-12-07"
     },
@@ -46,15 +46,15 @@
       "name": "Dow Jones 30",
       "region": "USA",
       "kind": "value",
-      "price": 50378.66,
-      "change": -382.13,
-      "change_pct": -0.75,
+      "price": 50420.61,
+      "change": -340.18,
+      "change_pct": -0.67,
       "spark": [
         50935.33,
         51257.32,
         51156.87,
         50760.79,
-        50378.66
+        50420.61
       ],
       "as_of": "2026-12-07"
     },
@@ -64,17 +64,17 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01,
+      "price": 5328.41,
+      "change": 104.47,
+      "change_pct": 2.0,
       "spark": [
-        5221.17,
-        5284.58,
         5348.86,
         5518.27,
-        5241.55
+        5241.55,
+        5223.94,
+        5328.41
       ],
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-08"
     },
     "nikkei": {
       "key": "nikkei",
@@ -82,17 +82,17 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 59944.73,
-      "change": -1665.17,
-      "change_pct": -2.7,
+      "price": 60012.33,
+      "change": 388.97,
+      "change_pct": 0.65,
       "spark": [
-        60070.75,
-        60355.85,
         60632.73,
         61609.9,
-        59944.73
+        59944.73,
+        59623.36,
+        60012.33
       ],
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-08"
     },
     "hangseng": {
       "key": "hangseng",
@@ -100,17 +100,17 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22272.52,
-      "change": -264.1,
-      "change_pct": -1.17,
+      "price": 22590.67,
+      "change": 238.81,
+      "change_pct": 1.07,
       "spark": [
-        22902.43,
-        22800.89,
         22663.35,
         22536.62,
-        22272.52
+        22272.52,
+        22351.86,
+        22590.67
       ],
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-08"
     },
     "ftse": {
       "key": "ftse",
@@ -118,15 +118,15 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10976.93,
-      "change": 0.63,
+      "price": 10976.9,
+      "change": 0.6,
       "change_pct": 0.01,
       "spark": [
         10785.4,
         10924.1,
         10926.5,
         10976.3,
-        10976.93
+        10976.9
       ],
       "as_of": "2026-12-07"
     },
@@ -153,33 +153,33 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1312.54,
+      "rate": 1320.72,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 160.34,
+      "rate": 160.41,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0874,
+      "rate": 1.0878,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6661,
+      "rate": 6.6615,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 104.64,
-      "change": -0.26,
-      "change_pct": -0.25,
+      "rate": 104.65,
+      "change": 0.01,
+      "change_pct": 0.01,
       "kind": "index"
     }
   },
@@ -189,27 +189,27 @@
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "$",
-      "price": 81.34,
-      "change": -1.81,
-      "change_pct": -2.18
+      "price": 81.1,
+      "change": -0.49,
+      "change_pct": -0.6
     },
     "gold": {
       "key": "gold",
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3802.4,
-      "change": 19.1,
-      "change_pct": 0.5
+      "price": 3813.9,
+      "change": 29.1,
+      "change_pct": 0.77
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 47529.8,
-      "change": 1120.85,
-      "change_pct": 2.42
+      "price": 47489.9,
+      "change": 86.46,
+      "change_pct": 0.18
     },
     "ust10y": {
       "key": "ust10y",
@@ -225,9 +225,9 @@
       "symbol": "^VIX",
       "name": "VIX",
       "unit": "",
-      "price": 23.35,
-      "change": 1.68,
-      "change_pct": 7.75
+      "price": 23.26,
+      "change": 1.59,
+      "change_pct": 7.34
     }
   },
   "headlines_raw": [
@@ -236,6 +236,12 @@
       "title": "This pharmaceutical stock could be a big winner in 2027",
       "url": "https://www.cnbc.com/2026/12/07/this-pharmaceutical-stock-could-be-a-big-winner-in-2027.html",
       "published": "Mon, 07 Dec 2026 18:08:54 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+      "url": "https://www.cnbc.com/2026/12/07/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "published": "Tue, 08 Dec 2026 00:09:18 GMT"
     },
     {
       "source": "CNBC Markets",
@@ -262,154 +268,148 @@
       "published": "Mon, 07 Dec 2026 15:03:11 GMT"
     },
     {
-      "source": "CNBC Markets",
-      "title": "'Grand Theft Auto VI' unlikely to derail Roblox recovery, Bank of America says",
-      "url": "https://www.cnbc.com/2026/12/07/grand-theft-auto-vi-unlikely-to-derail-roblox-recovery-bank-of-america-says-.html",
-      "published": "Mon, 07 Dec 2026 16:37:46 GMT"
+      "source": "MarketWatch Top",
+      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 00:38:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 00:27:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
       "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 20:30:00 GMT"
+      "published": "Mon, 07 Dec 2026 23:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
-      "url": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 20:24:00 GMT"
+      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+      "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:51:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 20:08:00 GMT"
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:45:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 20:06:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 19:55:00 GMT"
+      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 21:30:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Cartrack at Raymond James conference: growth, AI and focus",
-      "url": "https://www.investing.com/news/transcripts/cartrack-at-raymond-james-conference-growth-ai-and-focus-93CH-5071723",
-      "published": "2026-12-07 20:45:36"
+      "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
+      "published": "2026-12-08 06:54:20"
     },
     {
       "source": "Investing.com News",
-      "title": "Harmonic at raymond james tmt and consumer conference: broadband pivot",
-      "url": "https://www.investing.com/news/transcripts/harmonic-at-raymond-james-tmt-and-consumer-conference-broadband-pivot-93CH-5071722",
-      "published": "2026-12-07 20:45:34"
+      "title": "Booz Allen Hamilton stock gets Overweight rating from Morgan Stanley on growth outlook",
+      "url": "https://www.investing.com/news/analyst-ratings/booz-allen-hamilton-stock-gets-overweight-rating-from-morgan-stanley-on-growth-outlook-93CH-5072642",
+      "published": "2026-12-08 06:53:11"
     },
     {
       "source": "Investing.com News",
-      "title": "Nexstar at UBS media conference: growth plans meet legal hurdles",
-      "url": "https://www.investing.com/news/transcripts/nexstar-at-ubs-media-conference-growth-plans-meet-legal-hurdles-93CH-5071717",
-      "published": "2026-12-07 20:43:57"
+      "title": "Science Applications stock gets Underweight rating from Morgan Stanley on valuation, AI risk",
+      "url": "https://www.investing.com/news/analyst-ratings/science-applications-stock-gets-underweight-rating-from-morgan-stanley-on-valuation-ai-risk-93CH-5072641",
+      "published": "2026-12-08 06:53:01"
     },
     {
       "source": "Investing.com News",
-      "title": "Galaxy Digital at Goldman Sachs conference: AI and crypto converge",
-      "url": "https://www.investing.com/news/transcripts/galaxy-digital-at-goldman-sachs-conference-ai-and-crypto-converge-93CH-5071716",
-      "published": "2026-12-07 20:42:46"
+      "title": "Rolls-Royce stock price target lowered by Deutsche Bank on multiple adjustments",
+      "url": "https://www.investing.com/news/analyst-ratings/rollsroyce-stock-price-target-lowered-by-deutsche-bank-on-multiple-adjustments-93CH-5072640",
+      "published": "2026-12-08 06:52:55"
     },
     {
       "source": "Investing.com News",
-      "title": "Cogent Communications at UBS conference: growth push meets debt test",
-      "url": "https://www.investing.com/news/transcripts/cogent-communications-at-ubs-conference-growth-push-meets-debt-test-93CH-5071714",
-      "published": "2026-12-07 20:41:58"
+      "title": "New York Times sues Musk’s SpaceXSI for copyright infringement over AI training",
+      "url": "https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553",
+      "published": "2026-12-08 06:48:32"
     },
     {
       "source": "Investing.com News",
-      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-      "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553",
-      "published": "2026-12-07 20:36:37"
+      "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
+      "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631",
+      "published": "2026-12-08 06:48:19"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "ZDAY' ETF Built For This Security Moment: Hougan",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-07/success-of-extended-hours-depends-on-liquidity-newton-video",
-      "published": "Mon, 07 Dec 2026 20:44:47 GMT"
+      "title": "India Orders Release of Seized Scotch Whisky Amid UK Trade Row",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-orders-release-of-seized-scotch-whisky-amid-uk-trade-row",
+      "published": "Tue, 08 Dec 2026 06:57:13 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Stocks Fall as Pressure on Nvidia Keeps Mounting: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-      "published": "Sun, 06 Dec 2026 22:12:43 GMT"
+      "title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+      "published": "Mon, 07 Dec 2026 22:06:56 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Treasuries Hold Jobs-Report Gains as Tech Shares Stumble",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares",
-      "published": "Mon, 07 Dec 2026 14:48:11 GMT"
+      "title": "Brazil Unveils Debut Panda Bond as Lula Strengthens China Links",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/brazil-unveils-debut-panda-bond-domestic-debt-market-lula-strengthens-china-links",
+      "published": "Tue, 08 Dec 2026 06:55:08 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Latest Oil Market News and Analysis for Dec. 7",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
-      "published": "Sun, 06 Dec 2026 23:03:02 GMT"
+      "title": "Kenya Court Rules Trump’s America First Health Deal Violated Law",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-court-rules-trump-america-first-health-deal-violated-law",
+      "published": "Tue, 08 Dec 2026 06:54:18 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/bitcoin-bust-is-a-sideshow-to-wall-street-s-new-casino-economy",
-      "published": "Mon, 07 Dec 2026 20:18:52 GMT"
+      "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
+      "published": "Tue, 08 Dec 2026 06:53:56 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Why the ‘Trump Trade’ Is Fading",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/why-the-trump-trade-is-fading",
-      "published": "Mon, 07 Dec 2026 20:15:22 GMT"
+      "title": "Japan Bonds Rally as Demand for Long-Dated Debt Improves",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-bonds-jgb-rally-demand-for-long-dated-debt-improves",
+      "published": "Tue, 08 Dec 2026 06:18:09 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Nvidia shares fall 7% after delay to quarterly report",
-      "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-      "published": "Mon, 07 Dec 2026 19:58:36 GMT"
+      "title": "M&S to boost non-executive pay to help directors buy more shares",
+      "url": "https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 05:00:37 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Lula needs to do much more to save the Brazilian Amazon",
-      "url": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607",
-      "published": "Mon, 07 Dec 2026 17:24:10 GMT"
+      "title": "Caribbean island ‘ignored’ critical report on law enabling libertarian enclave",
+      "url": "https://www.ft.com/content/001e823a-d7a9-4aa7-a57a-1a04679fb9f9?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 05:00:29 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
-      "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-      "published": "Mon, 07 Dec 2026 16:20:11 GMT"
+      "title": "Cinven explores stake sale to bolster planned fundraising",
+      "url": "https://www.ft.com/content/115887a4-a1e3-4c51-85ec-00bd0d1b150a?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 05:00:29 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
-      "url": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
-      "published": "Mon, 07 Dec 2026 15:24:47 GMT"
+      "title": "US in talks with Glencore and First Quantum to build copper smelter",
+      "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 05:00:29 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Risks ahead in 2027",
-      "url": "https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1",
-      "published": "Mon, 07 Dec 2026 14:00:08 GMT"
+      "title": "South Korea holds opportunities beyond the chipmakers",
+      "url": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 05:00:28 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Crypto companies accelerate plans to tackle AI security threat",
-      "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
-      "published": "Mon, 07 Dec 2026 13:21:48 GMT"
+      "title": "Investment-grade inflation",
+      "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+      "published": "Tue, 08 Dec 2026 05:00:08 GMT"
     }
   ],
   "summary": {
