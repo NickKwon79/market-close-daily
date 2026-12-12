@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-12 09:43 KST",
+  "as_of_kst": "2026-12-12 20:18 KST",
   "as_of_date": "2026-12-12",
   "as_of_weekday": "SAT",
-  "build_unix": 1797036204,
+  "build_unix": 1797074336,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -64,15 +64,15 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71,
+      "price": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36,
       "spark": [
-        5241.55,
         5223.94,
         5328.41,
         5260.88,
-        5351.09
+        5351.09,
+        5064.32
       ],
       "as_of": "2026-12-11"
     },
@@ -82,15 +82,15 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 59814.04,
-      "change": 459.05,
-      "change_pct": 0.77,
+      "price": 57564.61,
+      "change": -2249.43,
+      "change_pct": -3.76,
       "spark": [
-        59944.73,
         59623.36,
         60012.33,
         59354.99,
-        59814.04
+        59814.04,
+        57564.61
       ],
       "as_of": "2026-12-11"
     },
@@ -100,15 +100,15 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22424.43,
-      "change": -18.86,
-      "change_pct": -0.08,
+      "price": 22227.41,
+      "change": -197.02,
+      "change_pct": -0.88,
       "spark": [
-        22272.52,
         22351.86,
         22552.78,
         22443.29,
-        22424.43
+        22424.43,
+        22227.41
       ],
       "as_of": "2026-12-11"
     },
@@ -118,15 +118,15 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10877.3,
-      "change": -100.9,
-      "change_pct": -0.92,
+      "price": 10790.9,
+      "change": -86.4,
+      "change_pct": -0.79,
       "spark": [
-        10976.3,
         10976.9,
         10951.7,
         10978.2,
-        10877.3
+        10877.3,
+        10790.9
       ],
       "as_of": "2026-12-11"
     },
@@ -136,15 +136,15 @@
       "name": "DAX",
       "region": "GERMANY",
       "kind": "broad",
-      "price": 25605.05,
-      "change": -370.21,
-      "change_pct": -1.43,
+      "price": 25315.6,
+      "change": -289.45,
+      "change_pct": -1.13,
       "spark": [
-        25917.05,
         25799.36,
         25758.99,
         25975.26,
-        25605.05
+        25605.05,
+        25315.6
       ],
       "as_of": "2026-12-11"
     }
@@ -153,7 +153,7 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1325.91,
+      "rate": 1323.7,
       "kind": "direct"
     },
     "USDJPY": {
@@ -171,15 +171,15 @@
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6781,
+      "rate": 6.6762,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 105.49,
-      "change": -0.18,
-      "change_pct": -0.17,
+      "rate": 105.51,
+      "change": -0.16,
+      "change_pct": -0.15,
       "kind": "index"
     }
   },
@@ -189,27 +189,27 @@
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "$",
-      "price": 76.95,
-      "change": -4.96,
-      "change_pct": -6.06
+      "price": 77.2,
+      "change": -4.71,
+      "change_pct": -5.75
     },
     "gold": {
       "key": "gold",
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3753.4,
-      "change": 7.6,
-      "change_pct": 0.2
+      "price": 3743.7,
+      "change": -2.1,
+      "change_pct": -0.06
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 47219.35,
-      "change": 342.72,
-      "change_pct": 0.73
+      "price": 47748.38,
+      "change": 817.93,
+      "change_pct": 1.74
     },
     "ust10y": {
       "key": "ust10y",
@@ -269,9 +269,27 @@
     },
     {
       "source": "MarketWatch Top",
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 02:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 02:01:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 01:31:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
       "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
       "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 00:13:00 GMT"
+      "published": "Sat, 12 Dec 2026 01:02:00 GMT"
     },
     {
       "source": "MarketWatch Top",
@@ -286,130 +304,112 @@
       "published": "Fri, 11 Dec 2026 22:27:00 GMT"
     },
     {
-      "source": "MarketWatch Top",
-      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:23:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:08:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:00:00 GMT"
+      "source": "Investing.com News",
+      "title": "Celsius Holdings: how InvestingPro called a 64% gain in 22 months",
+      "url": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
+      "published": "2026-12-12 11:10:31"
     },
     {
       "source": "Investing.com News",
-      "title": "KKR Infrastructure Conglomerate expands board, appoints three new directors",
-      "url": "https://www.investing.com/news/sec-filings/kkr-infrastructure-conglomerate-expands-board-appoints-three-new-directors-93CH-5083006",
-      "published": "2026-12-12 00:31:54"
+      "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+      "url": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
+      "published": "2026-12-12 11:07:01"
     },
     {
       "source": "Investing.com News",
-      "title": "Sellas Life Sciences director sells $87,000 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/sellas-life-sciences-director-sells-87000-in-common-stock-93CH-5083005",
-      "published": "2026-12-12 00:30:51"
+      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+      "url": "https://www.investing.com/news/stock-market-news/european-stocks-risk-lagging-us-equities-in-2027-as-ai-trade-recovers-5083459",
+      "published": "2026-12-12 11:04:03"
     },
     {
       "source": "Investing.com News",
-      "title": "Lyell Immunopharma CMO sells $7,869 in stock to cover taxes",
-      "url": "https://www.investing.com/news/insider-trading-news/lyell-immunopharma-cmo-sells-7869-in-stock-to-cover-taxes-93CH-5083004",
-      "published": "2026-12-12 00:30:42"
+      "title": "How InvestingPro spotted Intapp’s 46% decline 20 months early",
+      "url": "https://www.investing.com/news/investment-ideas/how-investingpro-spotted-intapps-46-decline-20-months-early-93CH-5083458",
+      "published": "2026-12-12 11:02:32"
     },
     {
       "source": "Investing.com News",
-      "title": "PMV Pharmaceuticals files to offer up to $75 million in common stock",
-      "url": "https://www.investing.com/news/sec-filings/pmv-pharmaceuticals-files-to-offer-up-to-75-million-in-common-stock-93CH-5082995",
-      "published": "2026-12-12 00:28:13"
+      "title": "Japan Post sells $1.37 million of Aflac stock",
+      "url": "https://www.investing.com/news/insider-trading-news/japan-post-sells-137-million-of-aflac-stock-93CH-5083457",
+      "published": "2026-12-12 11:01:43"
     },
     {
       "source": "Investing.com News",
-      "title": "Kennametal names Elizabeth Spoust as vice president and corporate controller",
-      "url": "https://www.investing.com/news/sec-filings/kennametal-names-elizabeth-spoust-as-vice-president-and-corporate-controller-93CH-5082994",
-      "published": "2026-12-12 00:24:36"
-    },
-    {
-      "source": "Investing.com News",
-      "title": "Yorkton Equity Group nears sale of Kelowna townhouse complex",
-      "url": "https://www.investing.com/news/company-news/yorkton-equity-group-nears-sale-of-kelowna-townhouse-complex-93CH-5082993",
-      "published": "2026-12-12 00:24:27"
+      "title": "Galaxy Gaming director buys $8,265 in common stock",
+      "url": "https://www.investing.com/news/insider-trading-news/galaxy-gaming-director-buys-8265-in-common-stock-93CH-5083450",
+      "published": "2026-12-12 10:45:53"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
-      "published": "Sat, 12 Dec 2026 00:12:49 GMT"
+      "title": "China Details Fentanyl-Linked Crackdown Before Xi’s US Visit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
+      "published": "Sat, 12 Dec 2026 07:40:31 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
-      "published": "Fri, 11 Dec 2026 23:36:40 GMT"
+      "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+      "published": "Sat, 12 Dec 2026 09:00:00 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
-      "published": "Fri, 11 Dec 2026 21:58:25 GMT"
+      "title": "Serbia Defense Factory Blast Hurts Hundreds, Forces Evacuations",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+      "published": "Sat, 12 Dec 2026 07:04:45 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
-      "published": "Fri, 11 Dec 2026 22:24:33 GMT"
+      "title": "Egypt Wraps Up IMF Program and Unlocks $2.3 Billion in Financing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing",
+      "published": "Sat, 12 Dec 2026 07:48:29 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Inside Nike’s Basketball Strategy With Karie Conner",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video",
-      "published": "Fri, 11 Dec 2026 22:12:24 GMT"
+      "title": "China Orders State Firms to Back Property, Push Reforms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
+      "published": "Sat, 12 Dec 2026 03:33:19 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Diameter, Redwood Among Quick Winners of Legoland Trade",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
-      "published": "Fri, 11 Dec 2026 20:57:33 GMT"
+      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
+      "published": "Sat, 12 Dec 2026 00:48:35 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Vistry shareholders balk at housebuilder’s £500mn cash call",
+      "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1",
+      "published": "Sat, 12 Dec 2026 05:00:37 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "MPs’ pension fund pulls BlackRock equity investments",
+      "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
+      "published": "Sat, 12 Dec 2026 05:00:37 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Market strategists should be bolder",
+      "url": "https://www.ft.com/content/b86278f2-3cbc-4e62-a744-d0d2ff6abe75?syn-25a6b1a6=1",
+      "published": "Sat, 12 Dec 2026 05:00:27 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "What investors need to look out for in 2027",
+      "url": "https://www.ft.com/content/413f9539-59a8-43f4-97d7-113138918165?syn-25a6b1a6=1",
+      "published": "Sat, 12 Dec 2026 05:00:19 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Zombie ETFs lurk in shadow of the boom",
+      "url": "https://www.ft.com/content/f24ec7a0-f825-4acd-bb63-b4a200538462",
+      "published": "Sat, 12 Dec 2026 05:00:09 GMT"
     },
     {
       "source": "FT Markets",
       "title": "US stocks recover after sell-off",
       "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
       "published": "Fri, 11 Dec 2026 21:09:56 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Oil tumbles to four-month low over Iran peace hopes",
-      "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
-      "published": "Fri, 11 Dec 2026 21:04:24 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
-      "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
-      "published": "Fri, 11 Dec 2026 18:46:49 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
-      "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-      "published": "Fri, 11 Dec 2026 18:20:58 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Dude, where’s my Santa rally?",
-      "url": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
-      "published": "Fri, 11 Dec 2026 15:52:09 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "UK accounting regulator probes BDO’s audit of Man City",
-      "url": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
-      "published": "Fri, 11 Dec 2026 15:38:34 GMT"
     }
   ],
   "summary": {
