@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-12 20:18 KST",
-  "as_of_date": "2026-12-12",
-  "as_of_weekday": "SAT",
-  "build_unix": 1797074336,
+  "as_of_kst": "2026-12-13 18:13 KST",
+  "as_of_date": "2026-12-13",
+  "as_of_weekday": "SUN",
+  "build_unix": 1797153189,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -207,9 +207,9 @@
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 47748.38,
-      "change": 817.93,
-      "change_pct": 1.74
+      "price": 48219.0,
+      "change": 616.94,
+      "change_pct": 1.3
     },
     "ust10y": {
       "key": "ust10y",
@@ -231,6 +231,18 @@
     }
   },
   "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "published": "Sat, 12 Dec 2026 16:28:45 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
+      "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
+      "published": "Sat, 12 Dec 2026 13:35:11 GMT"
+    },
     {
       "source": "CNBC Markets",
       "title": "Cybersecurity stocks have been on a roll amid security fears. But investors are cautious about lofty valuations",
@@ -256,160 +268,148 @@
       "published": "Fri, 11 Dec 2026 15:31:02 GMT"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
-      "url": "https://www.cnbc.com/2026/12/11/stephanie-link-broadcom-stock-picks-selloff.html",
-      "published": "Fri, 11 Dec 2026 14:09:32 GMT"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
-      "url": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
-      "published": "Fri, 11 Dec 2026 12:31:41 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 02:30:00 GMT"
-    },
-    {
       "source": "MarketWatch Top",
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 02:01:00 GMT"
+      "published": "Sat, 12 Dec 2026 23:00:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 01:31:00 GMT"
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 22:45:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 01:02:00 GMT"
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 22:30:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:33:00 GMT"
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 19:50:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:27:00 GMT"
+      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 19:16:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "These investors didn’t blink when their retirement accounts fell 30%",
+      "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 18:41:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Celsius Holdings: how InvestingPro called a 64% gain in 22 months",
-      "url": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
-      "published": "2026-12-12 11:10:31"
+      "title": "Kingdom Holding seeks $3.8 billion Riyad Bank stake from Saudi wealth fund",
+      "url": "https://www.investing.com/news/company-news/kingdom-holding-seeks-38-billion-riyad-bank-stake-from-saudi-wealth-fund-5083868",
+      "published": "2026-12-13 08:29:28"
     },
     {
       "source": "Investing.com News",
-      "title": "AI upends mathematics as machines tackle problems once reserved for humans",
-      "url": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
-      "published": "2026-12-12 11:07:01"
+      "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+      "url": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
+      "published": "2026-12-13 08:18:17"
     },
     {
       "source": "Investing.com News",
-      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
-      "url": "https://www.investing.com/news/stock-market-news/european-stocks-risk-lagging-us-equities-in-2027-as-ai-trade-recovers-5083459",
-      "published": "2026-12-12 11:04:03"
+      "title": "AstraZeneca eyes $10 billion Rhythm deal to boost rare disease business - FT",
+      "url": "https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865",
+      "published": "2026-12-13 08:06:41"
     },
     {
       "source": "Investing.com News",
-      "title": "How InvestingPro spotted Intapp’s 46% decline 20 months early",
-      "url": "https://www.investing.com/news/investment-ideas/how-investingpro-spotted-intapps-46-decline-20-months-early-93CH-5083458",
-      "published": "2026-12-12 11:02:32"
+      "title": "Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap",
+      "url": "https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856",
+      "published": "2026-12-13 07:27:31"
     },
     {
       "source": "Investing.com News",
-      "title": "Japan Post sells $1.37 million of Aflac stock",
-      "url": "https://www.investing.com/news/insider-trading-news/japan-post-sells-137-million-of-aflac-stock-93CH-5083457",
-      "published": "2026-12-12 11:01:43"
+      "title": "Ctt Pharmaceutical director buys $180 in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846",
+      "published": "2026-12-13 06:45:56"
     },
     {
       "source": "Investing.com News",
-      "title": "Galaxy Gaming director buys $8,265 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/galaxy-gaming-director-buys-8265-in-common-stock-93CH-5083450",
-      "published": "2026-12-12 10:45:53"
+      "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
+      "url": "https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+      "published": "2026-12-13 06:30:55"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "China Details Fentanyl-Linked Crackdown Before Xi’s US Visit",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
-      "published": "Sat, 12 Dec 2026 07:40:31 GMT"
+      "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+      "published": "Sun, 13 Dec 2026 02:54:44 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
-      "published": "Sat, 12 Dec 2026 09:00:00 GMT"
+      "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+      "published": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Serbia Defense Factory Blast Hurts Hundreds, Forces Evacuations",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
-      "published": "Sat, 12 Dec 2026 07:04:45 GMT"
+      "title": "Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
+      "published": "Sun, 13 Dec 2026 06:38:15 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Egypt Wraps Up IMF Program and Unlocks $2.3 Billion in Financing",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing",
-      "published": "Sat, 12 Dec 2026 07:48:29 GMT"
+      "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+      "published": "Sun, 13 Dec 2026 05:46:45 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "China Orders State Firms to Back Property, Push Reforms",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
-      "published": "Sat, 12 Dec 2026 03:33:19 GMT"
+      "title": "India Clears Parliament Expansion Law in Political Win for Modi",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
+      "published": "Sun, 13 Dec 2026 03:53:13 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
-      "published": "Sat, 12 Dec 2026 00:48:35 GMT"
+      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+      "published": "Sun, 13 Dec 2026 02:46:00 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Kremlin-backed fintech laundered $10bn using Tether",
+      "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+      "published": "Sun, 13 Dec 2026 05:00:09 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Iran expands attacks to throttle Gulf oil exports",
+      "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+      "published": "Sat, 12 Dec 2026 14:00:06 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
+      "url": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
+      "published": "Sat, 12 Dec 2026 11:00:08 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
+      "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+      "published": "Sat, 12 Dec 2026 11:00:08 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+      "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+      "published": "Sat, 12 Dec 2026 10:30:06 GMT"
     },
     {
       "source": "FT Markets",
       "title": "Vistry shareholders balk at housebuilder’s £500mn cash call",
       "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1",
       "published": "Sat, 12 Dec 2026 05:00:37 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "MPs’ pension fund pulls BlackRock equity investments",
-      "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
-      "published": "Sat, 12 Dec 2026 05:00:37 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Market strategists should be bolder",
-      "url": "https://www.ft.com/content/b86278f2-3cbc-4e62-a744-d0d2ff6abe75?syn-25a6b1a6=1",
-      "published": "Sat, 12 Dec 2026 05:00:27 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "What investors need to look out for in 2027",
-      "url": "https://www.ft.com/content/413f9539-59a8-43f4-97d7-113138918165?syn-25a6b1a6=1",
-      "published": "Sat, 12 Dec 2026 05:00:19 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Zombie ETFs lurk in shadow of the boom",
-      "url": "https://www.ft.com/content/f24ec7a0-f825-4acd-bb63-b4a200538462",
-      "published": "Sat, 12 Dec 2026 05:00:09 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "US stocks recover after sell-off",
-      "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-      "published": "Fri, 11 Dec 2026 21:09:56 GMT"
     }
   ],
   "summary": {
