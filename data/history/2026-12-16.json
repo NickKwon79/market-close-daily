@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-16 00:33 KST",
+  "as_of_kst": "2026-12-16 12:04 KST",
   "as_of_date": "2026-12-16",
   "as_of_weekday": "WED",
-  "build_unix": 1797348800,
+  "build_unix": 1797390265,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -10,15 +10,15 @@
       "name": "S&P 500",
       "region": "USA",
       "kind": "broad",
-      "price": 6961.99,
-      "change": -22.59,
-      "change_pct": -0.32,
+      "price": 6893.46,
+      "change": -91.12,
+      "change_pct": -1.3,
       "spark": [
         7258.07,
         7046.57,
         7066.17,
         6984.58,
-        6961.99
+        6893.46
       ],
       "as_of": "2026-12-15"
     },
@@ -28,15 +28,15 @@
       "name": "NASDAQ Composite",
       "region": "USA",
       "kind": "tech",
-      "price": 23334.64,
-      "change": 25.89,
-      "change_pct": 0.11,
+      "price": 23106.43,
+      "change": -202.32,
+      "change_pct": -0.87,
       "spark": [
         24063.38,
         23334.34,
         23587.96,
         23308.75,
-        23334.64
+        23106.43
       ],
       "as_of": "2026-12-15"
     },
@@ -46,15 +46,15 @@
       "name": "Dow Jones 30",
       "region": "USA",
       "kind": "value",
-      "price": 48135.83,
-      "change": -363.72,
-      "change_pct": -0.75,
+      "price": 47713.51,
+      "change": -786.04,
+      "change_pct": -1.62,
       "spark": [
         50735.17,
         49148.59,
         48993.88,
         48499.55,
-        48135.83
+        47713.51
       ],
       "as_of": "2026-12-15"
     },
@@ -64,17 +64,17 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5131.24,
-      "change": 66.92,
-      "change_pct": 1.32,
+      "price": 5008.1,
+      "change": -123.14,
+      "change_pct": -2.4,
       "spark": [
-        5328.41,
         5260.88,
         5351.09,
         5064.32,
-        5131.24
+        5131.24,
+        5008.1
       ],
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "nikkei": {
       "key": "nikkei",
@@ -82,17 +82,17 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 58683.56,
-      "change": 1118.95,
-      "change_pct": 1.94,
+      "price": 57484.78,
+      "change": -1198.78,
+      "change_pct": -2.04,
       "spark": [
-        60012.33,
         59354.99,
         59814.04,
         57564.61,
-        58683.56
+        58683.56,
+        57484.78
       ],
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "hangseng": {
       "key": "hangseng",
@@ -100,17 +100,17 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22126.36,
-      "change": -206.01,
-      "change_pct": -0.92,
+      "price": 21877.88,
+      "change": -454.49,
+      "change_pct": -2.04,
       "spark": [
         22443.29,
         22424.43,
         22227.41,
         22332.37,
-        22126.36
+        21877.88
       ],
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "ftse": {
       "key": "ftse",
@@ -118,15 +118,15 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10630.63,
-      "change": -127.07,
-      "change_pct": -1.18,
+      "price": 10757.7,
+      "change": -33.2,
+      "change_pct": -0.31,
       "spark": [
+        10951.7,
         10978.2,
         10877.3,
         10790.9,
-        10757.7,
-        10630.63
+        10757.7
       ],
       "as_of": "2026-12-15"
     },
@@ -136,15 +136,15 @@
       "name": "DAX",
       "region": "GERMANY",
       "kind": "broad",
-      "price": 25134.57,
-      "change": -223.75,
-      "change_pct": -0.88,
+      "price": 25358.32,
+      "change": 42.72,
+      "change_pct": 0.17,
       "spark": [
+        25758.99,
         25975.26,
         25605.05,
         25315.6,
-        25358.32,
-        25134.57
+        25358.32
       ],
       "as_of": "2026-12-15"
     }
@@ -153,33 +153,33 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1340.39,
+      "rate": 1351.08,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 161.93,
+      "rate": 161.91,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.075,
+      "rate": 1.0747,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6888,
+      "rate": 6.7103,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 105.95,
-      "change": 0.03,
-      "change_pct": 0.03,
+      "rate": 105.96,
+      "change": 0.04,
+      "change_pct": 0.04,
       "kind": "index"
     }
   },
@@ -189,227 +189,227 @@
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "$",
-      "price": 76.39,
-      "change": -1.13,
-      "change_pct": -1.46
+      "price": 76.69,
+      "change": -0.83,
+      "change_pct": -1.07
     },
     "gold": {
       "key": "gold",
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3714.9,
-      "change": 25.3,
-      "change_pct": 0.69
+      "price": 3704.5,
+      "change": 14.9,
+      "change_pct": 0.4
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 44788.52,
-      "change": -908.12,
-      "change_pct": -1.99
+      "price": 44748.64,
+      "change": -948.0,
+      "change_pct": -2.07
     },
     "ust10y": {
       "key": "ust10y",
       "symbol": "^TNX",
       "name": "10Y UST Yield",
       "unit": "%",
-      "price": 4.85,
-      "change": -0.01,
-      "change_pct": -0.16
+      "price": 4.84,
+      "change": -0.02,
+      "change_pct": -0.41
     },
     "vix": {
       "key": "vix",
       "symbol": "^VIX",
       "name": "VIX",
       "unit": "",
-      "price": 25.11,
-      "change": 0.5,
-      "change_pct": 2.03
+      "price": 25.4,
+      "change": 0.79,
+      "change_pct": 3.21
     }
   },
   "headlines_raw": [
     {
       "source": "CNBC Markets",
-      "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
-      "url": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
-      "published": "Tue, 15 Dec 2026 14:37:09 GMT"
+      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "published": "Tue, 15 Dec 2026 20:25:57 GMT"
     },
     {
       "source": "CNBC Markets",
-      "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more",
-      "url": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
-      "published": "Tue, 15 Dec 2026 13:17:23 GMT"
+      "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+      "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "published": "Wed, 16 Dec 2026 00:14:11 GMT"
     },
     {
       "source": "CNBC Markets",
-      "title": "Oracle earnings beat the Street. What analysts are saying",
-      "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
-      "published": "Tue, 15 Dec 2026 12:45:05 GMT"
+      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+      "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+      "published": "Tue, 15 Dec 2026 20:10:10 GMT"
     },
     {
       "source": "CNBC Markets",
-      "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
-      "url": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
-      "published": "Mon, 14 Dec 2026 20:36:11 GMT"
+      "title": "Investors can pick up extra yield in a 'quintessential' tax-free bond",
+      "url": "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
+      "published": "Tue, 15 Dec 2026 21:14:32 GMT"
     },
     {
       "source": "CNBC Markets",
-      "title": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
-      "url": "https://www.cnbc.com/2026/12/14/dont-look-now-nasdaq-100-nears-death-cross-technical-pattern.html",
-      "published": "Mon, 14 Dec 2026 19:51:28 GMT"
+      "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
+      "url": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html",
+      "published": "Tue, 15 Dec 2026 21:05:38 GMT"
     },
     {
       "source": "CNBC Markets",
-      "title": "Goldman on how to play defense in this tough market  — without paying up for it",
-      "url": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
-      "published": "Mon, 14 Dec 2026 19:03:40 GMT"
+      "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
+      "url": "https://www.cnbc.com/2026/12/15/shopifys-stock-is-setting-up-for-a-big-move-higher-heres-what-the-charts-say.html",
+      "published": "Tue, 15 Dec 2026 18:23:52 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-      "published": "Tue, 15 Dec 2026 15:28:00 GMT"
+      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 02:30:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-      "published": "Tue, 15 Dec 2026 15:23:00 GMT"
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 02:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
-      "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
-      "published": "Tue, 15 Dec 2026 15:22:00 GMT"
+      "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 02:00:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-      "url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-      "published": "Tue, 15 Dec 2026 15:14:00 GMT"
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 01:35:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
-      "url": "https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories",
-      "published": "Tue, 15 Dec 2026 15:10:00 GMT"
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "Wed, 16 Dec 2026 00:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
-      "url": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-      "published": "Tue, 15 Dec 2026 14:54:00 GMT"
+      "title": "Warren Buffett’s will: Radical transparency or TMI?",
+      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "published": "Tue, 15 Dec 2026 22:48:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Analysis-Wanted: Developing nation willing to be debt pause clause pioneer",
-      "url": "https://www.investing.com/news/economy-news/analysiswanted-developing-nation-willing-to-be-debt-pause-clause-pioneer-5087591",
-      "published": "2026-12-15 15:24:45"
+      "title": "Australia’s Westpac warns of rising stress among home and business borrowers",
+      "url": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557",
+      "published": "2026-12-16 02:36:20"
     },
     {
       "source": "Investing.com News",
-      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
-      "url": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751",
-      "published": "2026-12-15 15:24:28"
+      "title": "Verisk Analytics CFO sells $84,852 in common stock",
+      "url": "https://www.investing.com/news/insider-trading-news/verisk-analytics-cfo-sells-84852-in-common-stock-93CH-5088766",
+      "published": "2026-12-16 02:30:53"
     },
     {
       "source": "Investing.com News",
-      "title": "Hope Bancorp stock hits 52-week low at 10.51 USD",
-      "url": "https://www.investing.com/news/company-news/hope-bancorp-stock-hits-52week-low-at-1051-usd-93CH-5087840",
-      "published": "2026-12-15 15:22:52"
+      "title": "OpenAI urged U.S. lawmakers to review AI data sales to China - Business Insider",
+      "url": "https://www.investing.com/news/stock-market-news/openai-urged-us-lawmakers-to-review-ai-data-sales-to-china--business-insider-5088756",
+      "published": "2026-12-16 02:24:37"
     },
     {
       "source": "Investing.com News",
-      "title": "Home BancShares stock hits 52-week low at 25.49 USD",
-      "url": "https://www.investing.com/news/company-news/home-bancshares-stock-hits-52week-low-at-2549-usd-93CH-5087839",
-      "published": "2026-12-15 15:22:40"
+      "title": "Dollar holds ground as traders brace for more rate rises",
+      "url": "https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739",
+      "published": "2026-12-16 02:18:40"
     },
     {
       "source": "Investing.com News",
-      "title": "Thor Industries stock hits 52-week low at 62.76 USD",
-      "url": "https://www.investing.com/news/company-news/thor-industries-stock-hits-52week-low-at-6276-usd-93CH-5087838",
-      "published": "2026-12-15 15:20:26"
+      "title": "SEALSQ raises $150M in share offering at $3.00 per share",
+      "url": "https://www.investing.com/news/company-news/sealsq-raises-150m-in-share-offering-at-300-per-share-93CH-5088752",
+      "published": "2026-12-16 02:17:05"
     },
     {
       "source": "Investing.com News",
-      "title": "Steven Madden stock hits 52-week low at 31.31 USD",
-      "url": "https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-3131-usd-93CH-5087837",
-      "published": "2026-12-15 15:19:17"
+      "title": "Rimini Street executive sells $629,015 in common stock",
+      "url": "https://www.investing.com/news/insider-trading-news/rimini-street-executive-sells-629015-in-common-stock-93CH-5088750",
+      "published": "2026-12-16 02:15:59"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "US Stocks Drop as Concerns About Fed, AI Linger: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
-      "published": "Mon, 14 Dec 2026 22:19:53 GMT"
+      "title": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+      "published": "Tue, 15 Dec 2026 23:44:58 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Wockhardt Plans April US Debut of New Antibiotic for Superbugs",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/wockhardt-plans-april-us-debut-of-new-antibiotic-for-superbugs",
-      "published": "Tue, 15 Dec 2026 15:10:28 GMT"
+      "title": "India’s $100 Million-Plus IPOs Shine as Nifty Struggles",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/india-s-100-million-plus-ipos-shine-as-nifty-struggles",
+      "published": "Wed, 16 Dec 2026 02:33:16 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "AstraZeneca Finds Obesity Niche With $11 Billion Rhythm Deal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
-      "published": "Tue, 15 Dec 2026 07:08:05 GMT"
+      "title": "Billionaire Villar’s Vista Land Pays Bond, Dodges Major Default",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/billionaire-villar-s-vista-land-pays-bond-dodges-major-default",
+      "published": "Wed, 16 Dec 2026 02:32:56 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
-      "url": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
-      "published": "Tue, 15 Dec 2026 11:00:10 GMT"
+      "title": "Asian Stocks Slide to 8-Month Low, Bitcoin Falls: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "published": "Tue, 15 Dec 2026 22:06:31 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "BlackRock Sees EM Bonds Rebounding as Dollar Drag Fades",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-sees-em-bonds-rebounding-in-2027-as-dollar-drag-fades",
-      "published": "Tue, 15 Dec 2026 13:17:47 GMT"
+      "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
+      "published": "Wed, 16 Dec 2026 02:19:30 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
-      "published": "Tue, 15 Dec 2026 14:14:25 GMT"
+      "title": "Trump Meets With Xi As Leaders Wrap G20 Summit",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-meets-with-xi-as-leaders-wrap-g20-summit-video",
+      "published": "Wed, 16 Dec 2026 01:52:51 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Asia’s capex supercycle lives on",
+      "url": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
+      "published": "Wed, 16 Dec 2026 00:01:03 GMT"
     },
     {
       "source": "FT Markets",
       "title": "UK regulator ditches £9.1bn car finance compensation scheme",
       "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
-      "published": "Tue, 15 Dec 2026 14:26:08 GMT"
+      "published": "Tue, 15 Dec 2026 22:21:59 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Punting on a Santa rally?",
-      "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
-      "published": "Tue, 15 Dec 2026 13:39:08 GMT"
+      "title": "We wish you a miserable Christmas",
+      "url": "https://www.ft.com/content/d4057925-6f9e-44a5-9596-9017963f7dd1?syn-25a6b1a6=1",
+      "published": "Tue, 15 Dec 2026 21:00:00 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "BP shrinks oil output in CEO’s strategy overhaul",
+      "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
+      "url": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
+      "published": "Tue, 15 Dec 2026 19:47:49 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
+      "url": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
+      "published": "Tue, 15 Dec 2026 17:00:25 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
       "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-      "published": "Tue, 15 Dec 2026 13:38:04 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Europe’s power solidarity put to the test",
-      "url": "https://www.ft.com/content/14e73304-ea6a-46d6-b638-52a7d205f52f?syn-25a6b1a6=1",
-      "published": "Tue, 15 Dec 2026 12:00:07 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "US probes food and agricultural producers over surging prices",
-      "url": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
-      "published": "Tue, 15 Dec 2026 11:00:07 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "The rise of the chip-dollar",
-      "url": "https://www.ft.com/content/4528dfb5-4061-4600-88ee-2ae4cc3f2235?syn-25a6b1a6=1",
-      "published": "Tue, 15 Dec 2026 06:30:07 GMT"
+      "published": "Tue, 15 Dec 2026 16:54:25 GMT"
     }
   ],
   "summary": {
