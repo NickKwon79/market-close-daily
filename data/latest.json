@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-18 23:15 KST",
-  "as_of_date": "2026-12-18",
-  "as_of_weekday": "FRI",
-  "build_unix": 1797603312,
+  "as_of_kst": "2026-12-19 09:47 KST",
+  "as_of_date": "2026-12-19",
+  "as_of_weekday": "SAT",
+  "build_unix": 1797641265,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -10,17 +10,17 @@
       "name": "S&P 500",
       "region": "USA",
       "kind": "broad",
-      "price": 7196.6,
-      "change": 222.52,
-      "change_pct": 3.19,
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
       "spark": [
-        7066.17,
         6984.58,
         6893.46,
         6974.08,
-        7196.6
+        7196.6,
+        7301.33
       ],
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     "nasdaq": {
       "key": "nasdaq",
@@ -28,17 +28,17 @@
       "name": "NASDAQ Composite",
       "region": "USA",
       "kind": "tech",
-      "price": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14,
+      "price": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92,
       "spark": [
-        23587.96,
         23308.75,
         23106.43,
         23448.5,
-        24420.18
+        24420.18,
+        24888.18
       ],
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     "dow": {
       "key": "dow",
@@ -46,17 +46,17 @@
       "name": "Dow Jones 30",
       "region": "USA",
       "kind": "value",
-      "price": 48973.79,
-      "change": 1057.37,
-      "change_pct": 2.21,
+      "price": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
       "spark": [
-        48993.88,
         48499.55,
         47713.51,
         47916.42,
-        48973.79
+        48973.79,
+        49574.63
       ],
-      "as_of": "2026-12-17"
+      "as_of": "2026-12-18"
     },
     "kospi": {
       "key": "kospi",
@@ -64,15 +64,15 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06,
+      "price": 5153.66,
+      "change": 113.97,
+      "change_pct": 2.26,
       "spark": [
+        5064.32,
         5131.24,
         5010.04,
         5039.69,
-        5153.66,
-        5150.48
+        5153.66
       ],
       "as_of": "2026-12-18"
     },
@@ -82,15 +82,15 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 60482.35,
-      "change": 716.39,
-      "change_pct": 1.2,
+      "price": 59765.96,
+      "change": 1732.85,
+      "change_pct": 2.99,
       "spark": [
+        57564.61,
         58683.56,
         58198.21,
         58033.11,
-        59765.96,
-        60482.35
+        59765.96
       ],
       "as_of": "2026-12-18"
     },
@@ -100,15 +100,15 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22006.64,
-      "change": 133.97,
-      "change_pct": 0.61,
+      "price": 21872.67,
+      "change": -84.14,
+      "change_pct": -0.38,
       "spark": [
+        22227.41,
         22332.37,
         22126.36,
         21956.81,
-        21872.67,
-        22006.64
+        21872.67
       ],
       "as_of": "2026-12-18"
     },
@@ -118,15 +118,15 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10632.22,
-      "change": 35.92,
-      "change_pct": 0.34,
+      "price": 10596.3,
+      "change": 99.7,
+      "change_pct": 0.95,
       "spark": [
+        10790.9,
         10757.7,
         10604.9,
         10496.6,
-        10596.3,
-        10632.22
+        10596.3
       ],
       "as_of": "2026-12-18"
     },
@@ -136,15 +136,15 @@
       "name": "DAX",
       "region": "GERMANY",
       "kind": "broad",
-      "price": 25315.6,
-      "change": 140.09,
-      "change_pct": 0.56,
+      "price": 25175.51,
+      "change": 352.14,
+      "change_pct": 1.42,
       "spark": [
+        25315.6,
         25358.32,
         25141.77,
         24823.37,
-        25175.51,
-        25315.6
+        25175.51
       ],
       "as_of": "2026-12-18"
     }
@@ -153,33 +153,33 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1345.03,
+      "rate": 1344.02,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 161.67,
+      "rate": 161.5,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0689,
+      "rate": 1.0731,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6934,
+      "rate": 6.7025,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 106.27,
-      "change": 0.22,
-      "change_pct": 0.21,
+      "rate": 106.44,
+      "change": 0.39,
+      "change_pct": 0.37,
       "kind": "index"
     }
   },
@@ -198,18 +198,18 @@
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3654.3,
-      "change": -80.3,
-      "change_pct": -2.15
+      "price": 3675.1,
+      "change": -59.5,
+      "change_pct": -1.59
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 43999.23,
-      "change": -773.3,
-      "change_pct": -1.73
+      "price": 46124.21,
+      "change": 1351.68,
+      "change_pct": 3.02
     },
     "ust10y": {
       "key": "ust10y",
@@ -225,12 +225,30 @@
       "symbol": "^VIX",
       "name": "VIX",
       "unit": "",
-      "price": 20.46,
-      "change": 0.08,
-      "change_pct": 0.39
+      "price": 17.39,
+      "change": -2.99,
+      "change_pct": -14.67
     }
   },
   "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Apple is showing early signs of a longer-term comeback. What the charts say",
+      "url": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
+      "published": "Fri, 18 Dec 2026 18:08:35 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
+      "published": "Fri, 18 Dec 2026 20:01:52 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
+      "url": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
+      "published": "Fri, 18 Dec 2026 16:23:08 GMT"
+    },
     {
       "source": "CNBC Markets",
       "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
@@ -241,7 +259,7 @@
       "source": "CNBC Markets",
       "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
       "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "published": "Fri, 18 Dec 2026 13:39:23 GMT"
+      "published": "Fri, 18 Dec 2026 15:00:53 GMT"
     },
     {
       "source": "CNBC Markets",
@@ -250,166 +268,148 @@
       "published": "Fri, 18 Dec 2026 13:09:17 GMT"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
-      "url": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "published": "Thu, 17 Dec 2026 23:53:32 GMT"
+      "source": "MarketWatch Top",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 00:15:00 GMT"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Bonds could have a ‘sneakily good year’ in 2027. Where to invest now.",
-      "url": "https://www.cnbc.com/2026/12/17/credit-market-outlook-2027.html",
-      "published": "Thu, 17 Dec 2026 20:58:23 GMT"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Sezzle's skeptics see a subprime lender. This holiday season could prove them wrong",
-      "url": "https://www.cnbc.com/2026/12/17/sezzle-stock-subscriptions-credit-risk.html",
-      "published": "Thu, 17 Dec 2026 18:02:03 GMT"
+      "source": "MarketWatch Top",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 23:45:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 14:04:00 GMT"
+      "published": "Fri, 18 Dec 2026 23:32:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 14:03:00 GMT"
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 23:12:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
-      "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 13:57:00 GMT"
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 22:01:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
-      "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 13:33:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-      "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 13:14:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-      "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
-      "published": "Fri, 18 Dec 2026 12:13:00 GMT"
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 21:47:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "SharkNinja stock Buy rating reiterated by Stifel ahead of 2027 outlook",
-      "url": "https://www.investing.com/news/analyst-ratings/sharkninja-stock-buy-rating-reiterated-by-stifel-ahead-of-2027-outlook-93CH-5095112",
-      "published": "2026-12-18 13:52:51"
+      "title": "Russia accuses Ukraine of Black Sea escalation",
+      "url": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
+      "published": "2026-12-19 00:36:36"
     },
     {
       "source": "Investing.com News",
-      "title": "Jefferies reiterates Buy on Signet Jewelers stock, keeps $200 target",
-      "url": "https://www.investing.com/news/analyst-ratings/jefferies-reiterates-buy-on-signet-jewelers-stock-keeps-200-target-93CH-5095111",
-      "published": "2026-12-18 13:52:50"
+      "title": "Butterfly Network director sells $9.8 million in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/butterfly-network-director-sells-98-million-in-company-stock-93CH-5095979",
+      "published": "2026-12-19 00:31:05"
     },
     {
       "source": "Investing.com News",
-      "title": "ConnectM plans NYSE American uplisting and public offering",
-      "url": "https://www.investing.com/news/company-news/connectm-plans-nyse-american-uplisting-and-public-offering-93CH-5095110",
-      "published": "2026-12-18 13:52:34"
+      "title": "Arista Networks director Giancarlo sells $1M in stock",
+      "url": "https://www.investing.com/news/insider-trading-news/arista-networks-director-giancarlo-sells-1m-in-stock-93CH-5095978",
+      "published": "2026-12-19 00:30:55"
     },
     {
       "source": "Investing.com News",
-      "title": "Why is CSG stock sliding today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-csg-stock-sliding-today-93CH-5095104",
-      "published": "2026-12-18 13:50:02"
+      "title": "Stocks close higher for third day but Micron weighs on chip rally",
+      "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+      "published": "2026-12-19 00:30:21"
     },
     {
       "source": "Investing.com News",
-      "title": "DTST to acquire Nodeware cybersecurity assets from Infinite Group",
-      "url": "https://www.investing.com/news/company-news/dtst-to-acquire-nodeware-cybersecurity-assets-from-infinite-group-93CH-5095099",
-      "published": "2026-12-18 13:48:37"
+      "title": "PhenixFIN CEO David Lorber buys $197K in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/phenixfin-ceo-david-lorber-buys-197k-in-company-stock-93CH-5095965",
+      "published": "2026-12-19 00:15:55"
     },
     {
       "source": "Investing.com News",
-      "title": "ICE completes MarketAxess acquisition at $167 per share",
-      "url": "https://www.investing.com/news/company-news/ice-completes-marketaxess-acquisition-at-167-per-share-93CH-5095098",
-      "published": "2026-12-18 13:48:34"
+      "title": "Via Transportation CEO sells $2.2M in stock for taxes",
+      "url": "https://www.investing.com/news/insider-trading-news/via-transportation-ceo-sells-22m-in-stock-for-taxes-93CH-5095963",
+      "published": "2026-12-19 00:15:52"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher",
-      "published": "Fri, 18 Dec 2026 13:51:03 GMT"
+      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+      "published": "Fri, 18 Dec 2026 23:14:46 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Nuclear Buildout to Slow as Projects Face Delays, BNEF Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/nuclear-buildout-to-slow-as-projects-face-delays-bnef-says",
-      "published": "Fri, 18 Dec 2026 14:00:00 GMT"
+      "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+      "published": "Fri, 18 Dec 2026 19:00:09 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Canada Retail Sales Cool as Autos Fall, Gas Prices Ease",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
-      "published": "Fri, 18 Dec 2026 13:30:02 GMT"
+      "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+      "published": "Sat, 19 Dec 2026 00:12:55 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Latest Oil Market News and Analysis for Dec. 18",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
-      "published": "Thu, 17 Dec 2026 23:01:58 GMT"
+      "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
+      "published": "Fri, 18 Dec 2026 23:56:31 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-      "published": "Thu, 17 Dec 2026 22:19:55 GMT"
+      "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
+      "published": "Fri, 18 Dec 2026 22:42:28 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Blackstone’s Head of European Infrastructure Lending Leaves Firm",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/blackstone-s-head-of-european-infrastructure-lending-leaves-firm",
-      "published": "Fri, 18 Dec 2026 13:47:28 GMT"
+      "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
+      "published": "Fri, 18 Dec 2026 23:28:20 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "US tech stocks set to weaken after one-day surge",
+      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 23:30:31 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "US stocks extend gains after one-day surge",
       "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-      "published": "Fri, 18 Dec 2026 12:50:46 GMT"
+      "published": "Fri, 18 Dec 2026 21:06:15 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
-      "url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
-      "published": "Fri, 18 Dec 2026 12:30:10 GMT"
+      "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+      "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 20:10:32 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
-      "url": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
-      "published": "Fri, 18 Dec 2026 12:13:35 GMT"
+      "title": "Robinhood users trading with Grok AI can opt out of human controls",
+      "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 18:34:38 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "What the G20 actually had to say about climate and clean energy",
-      "url": "https://www.ft.com/content/cdc489dc-eedb-47c5-a716-c49964cdc9a9?syn-25a6b1a6=1",
-      "published": "Fri, 18 Dec 2026 12:01:09 GMT"
+      "title": "It is back to basics for investors",
+      "url": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 18:00:10 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "When it comes to stocks, ‘growth’ and ‘value’ are just labels",
-      "url": "https://www.ft.com/content/1861fc7f-8cfc-46c8-be58-108774c687ca",
-      "published": "Fri, 18 Dec 2026 12:00:11 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-      "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
-      "published": "Fri, 18 Dec 2026 09:38:35 GMT"
+      "title": "Directors’ Deals: Metlen chair increases family stake",
+      "url": "https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae",
+      "published": "Fri, 18 Dec 2026 18:00:10 GMT"
     }
   ],
   "summary": {

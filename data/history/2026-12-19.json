@@ -1,0 +1,451 @@
+{
+  "as_of_kst": "2026-12-19 09:47 KST",
+  "as_of_date": "2026-12-19",
+  "as_of_weekday": "SAT",
+  "build_unix": 1797641265,
+  "indexes": {
+    "sp500": {
+      "key": "sp500",
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "region": "USA",
+      "kind": "broad",
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "spark": [
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33
+      ],
+      "as_of": "2026-12-18"
+    },
+    "nasdaq": {
+      "key": "nasdaq",
+      "symbol": "^IXIC",
+      "name": "NASDAQ Composite",
+      "region": "USA",
+      "kind": "tech",
+      "price": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92,
+      "spark": [
+        23308.75,
+        23106.43,
+        23448.5,
+        24420.18,
+        24888.18
+      ],
+      "as_of": "2026-12-18"
+    },
+    "dow": {
+      "key": "dow",
+      "symbol": "^DJI",
+      "name": "Dow Jones 30",
+      "region": "USA",
+      "kind": "value",
+      "price": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
+      "spark": [
+        48499.55,
+        47713.51,
+        47916.42,
+        48973.79,
+        49574.63
+      ],
+      "as_of": "2026-12-18"
+    },
+    "kospi": {
+      "key": "kospi",
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "region": "KOREA",
+      "kind": "broad",
+      "price": 5153.66,
+      "change": 113.97,
+      "change_pct": 2.26,
+      "spark": [
+        5064.32,
+        5131.24,
+        5010.04,
+        5039.69,
+        5153.66
+      ],
+      "as_of": "2026-12-18"
+    },
+    "nikkei": {
+      "key": "nikkei",
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "region": "JAPAN",
+      "kind": "broad",
+      "price": 59765.96,
+      "change": 1732.85,
+      "change_pct": 2.99,
+      "spark": [
+        57564.61,
+        58683.56,
+        58198.21,
+        58033.11,
+        59765.96
+      ],
+      "as_of": "2026-12-18"
+    },
+    "hangseng": {
+      "key": "hangseng",
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "region": "HONG KONG",
+      "kind": "broad",
+      "price": 21872.67,
+      "change": -84.14,
+      "change_pct": -0.38,
+      "spark": [
+        22227.41,
+        22332.37,
+        22126.36,
+        21956.81,
+        21872.67
+      ],
+      "as_of": "2026-12-18"
+    },
+    "ftse": {
+      "key": "ftse",
+      "symbol": "^FTSE",
+      "name": "FTSE 100",
+      "region": "UK",
+      "kind": "broad",
+      "price": 10596.3,
+      "change": 99.7,
+      "change_pct": 0.95,
+      "spark": [
+        10790.9,
+        10757.7,
+        10604.9,
+        10496.6,
+        10596.3
+      ],
+      "as_of": "2026-12-18"
+    },
+    "dax": {
+      "key": "dax",
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "region": "GERMANY",
+      "kind": "broad",
+      "price": 25175.51,
+      "change": 352.14,
+      "change_pct": 1.42,
+      "spark": [
+        25315.6,
+        25358.32,
+        25141.77,
+        24823.37,
+        25175.51
+      ],
+      "as_of": "2026-12-18"
+    }
+  },
+  "fx": {
+    "USDKRW": {
+      "key": "USDKRW",
+      "pair": "USD/KRW",
+      "rate": 1344.02,
+      "kind": "direct"
+    },
+    "USDJPY": {
+      "key": "USDJPY",
+      "pair": "USD/JPY",
+      "rate": 161.5,
+      "kind": "direct"
+    },
+    "EURUSD": {
+      "key": "EURUSD",
+      "pair": "EUR/USD",
+      "rate": 1.0731,
+      "kind": "inverse"
+    },
+    "USDCNY": {
+      "key": "USDCNY",
+      "pair": "USD/CNY",
+      "rate": 6.7025,
+      "kind": "direct"
+    },
+    "DXY": {
+      "key": "DXY",
+      "pair": "DXY",
+      "rate": 106.44,
+      "change": 0.39,
+      "change_pct": 0.37,
+      "kind": "index"
+    }
+  },
+  "commodities": {
+    "wti": {
+      "key": "wti",
+      "symbol": "CL=F",
+      "name": "WTI Crude",
+      "unit": "$",
+      "price": 81.05,
+      "change": -0.46,
+      "change_pct": -0.56
+    },
+    "gold": {
+      "key": "gold",
+      "symbol": "GC=F",
+      "name": "Gold",
+      "unit": "$",
+      "price": 3675.1,
+      "change": -59.5,
+      "change_pct": -1.59
+    },
+    "btc": {
+      "key": "btc",
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "unit": "$",
+      "price": 46124.21,
+      "change": 1351.68,
+      "change_pct": 3.02
+    },
+    "ust10y": {
+      "key": "ust10y",
+      "symbol": "^TNX",
+      "name": "10Y UST Yield",
+      "unit": "%",
+      "price": 4.98,
+      "change": 0.01,
+      "change_pct": 0.16
+    },
+    "vix": {
+      "key": "vix",
+      "symbol": "^VIX",
+      "name": "VIX",
+      "unit": "",
+      "price": 17.39,
+      "change": -2.99,
+      "change_pct": -14.67
+    }
+  },
+  "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Apple is showing early signs of a longer-term comeback. What the charts say",
+      "url": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
+      "published": "Fri, 18 Dec 2026 18:08:35 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
+      "published": "Fri, 18 Dec 2026 20:01:52 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
+      "url": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
+      "published": "Fri, 18 Dec 2026 16:23:08 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
+      "url": "https://www.cnbc.com/2026/12/18/a-used-car-stock-is-heading-for-even-more-gains-two-analysts-say.html",
+      "published": "Fri, 18 Dec 2026 13:36:14 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "published": "Fri, 18 Dec 2026 15:00:53 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
+      "url": "https://www.cnbc.com/2026/12/18/fridays-biggest-wall-street-calls-like-anthropic.html",
+      "published": "Fri, 18 Dec 2026 13:09:17 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "Sat, 19 Dec 2026 00:15:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 23:45:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 23:32:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 23:12:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 22:01:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "published": "Fri, 18 Dec 2026 21:47:00 GMT"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Russia accuses Ukraine of Black Sea escalation",
+      "url": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
+      "published": "2026-12-19 00:36:36"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Butterfly Network director sells $9.8 million in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/butterfly-network-director-sells-98-million-in-company-stock-93CH-5095979",
+      "published": "2026-12-19 00:31:05"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Arista Networks director Giancarlo sells $1M in stock",
+      "url": "https://www.investing.com/news/insider-trading-news/arista-networks-director-giancarlo-sells-1m-in-stock-93CH-5095978",
+      "published": "2026-12-19 00:30:55"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Stocks close higher for third day but Micron weighs on chip rally",
+      "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+      "published": "2026-12-19 00:30:21"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "PhenixFIN CEO David Lorber buys $197K in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/phenixfin-ceo-david-lorber-buys-197k-in-company-stock-93CH-5095965",
+      "published": "2026-12-19 00:15:55"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Via Transportation CEO sells $2.2M in stock for taxes",
+      "url": "https://www.investing.com/news/insider-trading-news/via-transportation-ceo-sells-22m-in-stock-for-taxes-93CH-5095963",
+      "published": "2026-12-19 00:15:52"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+      "published": "Fri, 18 Dec 2026 23:14:46 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+      "published": "Fri, 18 Dec 2026 19:00:09 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+      "published": "Sat, 19 Dec 2026 00:12:55 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
+      "published": "Fri, 18 Dec 2026 23:56:31 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
+      "published": "Fri, 18 Dec 2026 22:42:28 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
+      "published": "Fri, 18 Dec 2026 23:28:20 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 23:30:31 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "US stocks extend gains after one-day surge",
+      "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 21:06:15 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+      "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 20:10:32 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Robinhood users trading with Grok AI can opt out of human controls",
+      "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 18:34:38 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "It is back to basics for investors",
+      "url": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+      "published": "Fri, 18 Dec 2026 18:00:10 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Directors’ Deals: Metlen chair increases family stake",
+      "url": "https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae",
+      "published": "Fri, 18 Dec 2026 18:00:10 GMT"
+    }
+  ],
+  "summary": {
+    "headlines": [
+      {
+        "title_ko": "美 CPI 서프라이즈에도 S&P 500·나스닥 사상최고 마감, 테크가 견인",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/05/13/stock-market-today.html",
+        "time_label": "23:00"
+      },
+      {
+        "title_ko": "연준, 인플레 둔화 흐름 속 추가 인하 경로 유지 관측",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/markets/us/fed-rate-cut-2026/",
+        "time_label": "21:30"
+      },
+      {
+        "title_ko": "삼성전자 CXL 메모리 양산 발표에 KOSPI 7,844 사상최고",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-05-14/kospi-record",
+        "time_label": "15:30"
+      },
+      {
+        "title_ko": "BOJ, 임금·물가 사이클 강화 시 추가 정상화 가능 시사",
+        "source": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/announcements/2026/",
+        "time_label": "10:00"
+      },
+      {
+        "title_ko": "英 1Q GDP 컨센서스 부합, 스타머 정치 리스크는 여전",
+        "source": "FT",
+        "url": "https://www.ft.com/content/uk-gdp-2026q1",
+        "time_label": "17:00"
+      }
+    ],
+    "market_summary_ko": "미국 인플레이션 경계감에도 테크 모멘텀이 지수를 끌어올렸고, 아시아 세션에서는 삼성전자 CXL 모멘텀에 KOSPI가 다시 사상최고를 갈아엎었다. Fed 인하 vs BOJ 인상 디버전스가 달러 강세를 떠받치는 가운데, 다음 분기점은 5/21 NVDA 실적이다.",
+    "risk_sentiment": "RISK-ON"
+  }
+}
