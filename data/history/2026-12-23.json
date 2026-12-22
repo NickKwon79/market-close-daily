@@ -1,0 +1,451 @@
+{
+  "as_of_kst": "2026-12-23 00:14 KST",
+  "as_of_date": "2026-12-23",
+  "as_of_weekday": "WED",
+  "build_unix": 1797952465,
+  "indexes": {
+    "sp500": {
+      "key": "sp500",
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "region": "USA",
+      "kind": "broad",
+      "price": 7297.85,
+      "change": -51.31,
+      "change_pct": -0.7,
+      "spark": [
+        6974.08,
+        7196.6,
+        7301.33,
+        7349.16,
+        7297.85
+      ],
+      "as_of": "2026-12-22"
+    },
+    "nasdaq": {
+      "key": "nasdaq",
+      "symbol": "^IXIC",
+      "name": "NASDAQ Composite",
+      "region": "USA",
+      "kind": "tech",
+      "price": 24676.11,
+      "change": -341.17,
+      "change_pct": -1.36,
+      "spark": [
+        23448.5,
+        24420.18,
+        24888.18,
+        25017.28,
+        24676.11
+      ],
+      "as_of": "2026-12-22"
+    },
+    "dow": {
+      "key": "dow",
+      "symbol": "^DJI",
+      "name": "Dow Jones 30",
+      "region": "USA",
+      "kind": "value",
+      "price": 49793.85,
+      "change": -5.98,
+      "change_pct": -0.01,
+      "spark": [
+        47916.42,
+        48973.79,
+        49574.63,
+        49799.83,
+        49793.85
+      ],
+      "as_of": "2026-12-22"
+    },
+    "kospi": {
+      "key": "kospi",
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "region": "KOREA",
+      "kind": "broad",
+      "price": 5290.34,
+      "change": 139.86,
+      "change_pct": 2.72,
+      "spark": [
+        5010.04,
+        5039.69,
+        5153.66,
+        5150.48,
+        5290.34
+      ],
+      "as_of": "2026-12-22"
+    },
+    "nikkei": {
+      "key": "nikkei",
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "region": "JAPAN",
+      "kind": "broad",
+      "price": 61438.76,
+      "change": 956.41,
+      "change_pct": 1.58,
+      "spark": [
+        58198.21,
+        58033.11,
+        59765.96,
+        60482.35,
+        61438.76
+      ],
+      "as_of": "2026-12-22"
+    },
+    "hangseng": {
+      "key": "hangseng",
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "region": "HONG KONG",
+      "kind": "broad",
+      "price": 22230.68,
+      "change": 15.88,
+      "change_pct": 0.07,
+      "spark": [
+        21956.81,
+        21872.67,
+        22006.64,
+        22214.8,
+        22230.68
+      ],
+      "as_of": "2026-12-22"
+    },
+    "ftse": {
+      "key": "ftse",
+      "symbol": "^FTSE",
+      "name": "FTSE 100",
+      "region": "UK",
+      "kind": "broad",
+      "price": 10793.28,
+      "change": 39.78,
+      "change_pct": 0.37,
+      "spark": [
+        10496.6,
+        10596.3,
+        10684.8,
+        10753.5,
+        10793.28
+      ],
+      "as_of": "2026-12-22"
+    },
+    "dax": {
+      "key": "dax",
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "region": "GERMANY",
+      "kind": "broad",
+      "price": 25949.7,
+      "change": 162.73,
+      "change_pct": 0.63,
+      "spark": [
+        24823.37,
+        25175.51,
+        25464.88,
+        25786.97,
+        25949.7
+      ],
+      "as_of": "2026-12-22"
+    }
+  },
+  "fx": {
+    "USDKRW": {
+      "key": "USDKRW",
+      "pair": "USD/KRW",
+      "rate": 1337.41,
+      "kind": "direct"
+    },
+    "USDJPY": {
+      "key": "USDJPY",
+      "pair": "USD/JPY",
+      "rate": 161.56,
+      "kind": "direct"
+    },
+    "EURUSD": {
+      "key": "EURUSD",
+      "pair": "EUR/USD",
+      "rate": 1.0711,
+      "kind": "inverse"
+    },
+    "USDCNY": {
+      "key": "USDCNY",
+      "pair": "USD/CNY",
+      "rate": 6.6958,
+      "kind": "direct"
+    },
+    "DXY": {
+      "key": "DXY",
+      "pair": "DXY",
+      "rate": 106.06,
+      "change": -0.1,
+      "change_pct": -0.1,
+      "kind": "index"
+    }
+  },
+  "commodities": {
+    "wti": {
+      "key": "wti",
+      "symbol": "CL=F",
+      "name": "WTI Crude",
+      "unit": "$",
+      "price": 84.08,
+      "change": 2.14,
+      "change_pct": 2.61
+    },
+    "gold": {
+      "key": "gold",
+      "symbol": "GC=F",
+      "name": "Gold",
+      "unit": "$",
+      "price": 3625.1,
+      "change": -10.8,
+      "change_pct": -0.3
+    },
+    "btc": {
+      "key": "btc",
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "unit": "$",
+      "price": 45441.03,
+      "change": 456.71,
+      "change_pct": 1.02
+    },
+    "ust10y": {
+      "key": "ust10y",
+      "symbol": "^TNX",
+      "name": "10Y UST Yield",
+      "unit": "%",
+      "price": 5.01,
+      "change": -0.0,
+      "change_pct": -0.02
+    },
+    "vix": {
+      "key": "vix",
+      "symbol": "^VIX",
+      "name": "VIX",
+      "unit": "",
+      "price": 17.64,
+      "change": 0.64,
+      "change_pct": 3.76
+    }
+  },
+  "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
+      "url": "https://www.cnbc.com/2026/12/22/piper-sandler-says-buy-reits-in-2027-to-ride-out-the-bumpy-economy.html",
+      "published": "Tue, 22 Dec 2026 14:57:13 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
+      "url": "https://www.cnbc.com/2026/12/22/kbw-downgrades-coinbase.html",
+      "published": "Tue, 22 Dec 2026 14:08:12 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
+      "url": "https://www.cnbc.com/2026/12/22/big-tuesday-analyst-calls-on-wall-street-like-anthropic.html",
+      "published": "Tue, 22 Dec 2026 13:37:40 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+      "url": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "published": "Mon, 21 Dec 2026 23:33:10 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+      "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
+      "published": "Mon, 21 Dec 2026 19:12:51 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "published": "Mon, 21 Dec 2026 18:27:13 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "Tue, 22 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "Tue, 22 Dec 2026 14:45:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "You could have over $400 in unused perks hiding in your subscriptions",
+      "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+      "published": "Tue, 22 Dec 2026 14:45:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?",
+      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "published": "Tue, 22 Dec 2026 14:45:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
+      "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+      "published": "Tue, 22 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "published": "Tue, 22 Dec 2026 13:55:00 GMT"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "S&P 500, Nasdaq open lower as chip export-control bill hits AI trade",
+      "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-lower-as-chip-exportcontrol-bill-hits-ai-trade-5100527",
+      "published": "2026-12-22 14:42:56"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+      "url": "https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526",
+      "published": "2026-12-22 14:42:45"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Chile files criminal complaint against Anglo American for environmental damage",
+      "url": "https://www.investing.com/news/stock-market-news/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage-5100525",
+      "published": "2026-12-22 14:42:26"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Thor Industries stock rating reiterated Hold by StoneX on strategy update",
+      "url": "https://www.investing.com/news/analyst-ratings/thor-industries-stock-rating-reiterated-hold-by-stonex-on-strategy-update-93CH-5100522",
+      "published": "2026-12-22 14:39:14"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "MHP Q3 2026 slides: EBITDA turns negative amid war pressures",
+      "url": "https://www.investing.com/news/company-news/mhp-q3-2026-slides-ebitda-turns-negative-amid-war-pressures-93CH-5100521",
+      "published": "2026-12-22 14:37:33"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Cosmos Health outlines DRS share registration option for shareholders",
+      "url": "https://www.investing.com/news/company-news/cosmos-health-outlines-drs-share-registration-option-for-shareholders-93CH-5100520",
+      "published": "2026-12-22 14:36:28"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "S&P 500 Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+      "published": "Tue, 22 Dec 2026 09:39:35 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "US Stocks Decline as AI Chip Crackdown Halts Rally: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "published": "Mon, 21 Dec 2026 22:06:56 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Adnoc Seeks to Purchase Two Older LNG Ships for Hormuz Runs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/adnoc-seeks-to-purchase-two-older-lng-ships-for-hormuz-runs",
+      "published": "Tue, 22 Dec 2026 15:05:06 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "AI Shopping Goes Mainstream, With a Catch",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/ai-shopping-goes-mainstream-with-a-catch-video",
+      "published": "Tue, 22 Dec 2026 14:55:07 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "UK Grid Operator Faces £500 Million Funding Gap as Costs Soar",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-grid-operator-faces-500-million-funding-gap-as-costs-soar",
+      "published": "Tue, 22 Dec 2026 14:51:53 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "UK Data Strengthens Benign End to Year",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/uk-data-strengthens-benign-end-to-year-video",
+      "published": "Tue, 22 Dec 2026 14:48:02 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Chip stocks fall on US export curbs",
+      "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+      "published": "Tue, 22 Dec 2026 14:48:00 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+      "url": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+      "published": "Tue, 22 Dec 2026 13:18:48 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "European bank stocks set for worst year since 2022",
+      "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+      "published": "Tue, 22 Dec 2026 11:00:03 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "The sell-off in bank stocks",
+      "url": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1",
+      "published": "Tue, 22 Dec 2026 06:30:03 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Italian agribusiness group explores London IPO of international division",
+      "url": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
+      "published": "Tue, 22 Dec 2026 05:00:23 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Lion Finance proves London’s deal traffic runs both ways",
+      "url": "https://www.ft.com/content/4f6bc00e-c238-471b-95a0-911a632e1363?syn-25a6b1a6=1",
+      "published": "Tue, 22 Dec 2026 05:00:23 GMT"
+    }
+  ],
+  "summary": {
+    "headlines": [
+      {
+        "title_ko": "美 CPI 서프라이즈에도 S&P 500·나스닥 사상최고 마감, 테크가 견인",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/05/13/stock-market-today.html",
+        "time_label": "23:00"
+      },
+      {
+        "title_ko": "연준, 인플레 둔화 흐름 속 추가 인하 경로 유지 관측",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/markets/us/fed-rate-cut-2026/",
+        "time_label": "21:30"
+      },
+      {
+        "title_ko": "삼성전자 CXL 메모리 양산 발표에 KOSPI 7,844 사상최고",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-05-14/kospi-record",
+        "time_label": "15:30"
+      },
+      {
+        "title_ko": "BOJ, 임금·물가 사이클 강화 시 추가 정상화 가능 시사",
+        "source": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/announcements/2026/",
+        "time_label": "10:00"
+      },
+      {
+        "title_ko": "英 1Q GDP 컨센서스 부합, 스타머 정치 리스크는 여전",
+        "source": "FT",
+        "url": "https://www.ft.com/content/uk-gdp-2026q1",
+        "time_label": "17:00"
+      }
+    ],
+    "market_summary_ko": "미국 인플레이션 경계감에도 테크 모멘텀이 지수를 끌어올렸고, 아시아 세션에서는 삼성전자 CXL 모멘텀에 KOSPI가 다시 사상최고를 갈아엎었다. Fed 인하 vs BOJ 인상 디버전스가 달러 강세를 떠받치는 가운데, 다음 분기점은 5/21 NVDA 실적이다.",
+    "risk_sentiment": "RISK-ON"
+  }
+}
