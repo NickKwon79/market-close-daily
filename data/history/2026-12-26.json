@@ -1,0 +1,445 @@
+{
+  "as_of_kst": "2026-12-26 00:00 KST",
+  "as_of_date": "2026-12-26",
+  "as_of_weekday": "SAT",
+  "build_unix": 1798210858,
+  "indexes": {
+    "sp500": {
+      "key": "sp500",
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "region": "USA",
+      "kind": "broad",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "spark": [
+        7301.33,
+        7349.16,
+        7318.07,
+        7378.44,
+        7430.93
+      ],
+      "as_of": "2026-12-24"
+    },
+    "nasdaq": {
+      "key": "nasdaq",
+      "symbol": "^IXIC",
+      "name": "NASDAQ Composite",
+      "region": "USA",
+      "kind": "tech",
+      "price": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "spark": [
+        24888.18,
+        25017.28,
+        24745.98,
+        25028.96,
+        25187.15
+      ],
+      "as_of": "2026-12-24"
+    },
+    "dow": {
+      "key": "dow",
+      "symbol": "^DJI",
+      "name": "Dow Jones 30",
+      "region": "USA",
+      "kind": "value",
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "spark": [
+        49574.63,
+        49799.83,
+        49781.23,
+        50106.46,
+        50539.15
+      ],
+      "as_of": "2026-12-24"
+    },
+    "kospi": {
+      "key": "kospi",
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "region": "KOREA",
+      "kind": "broad",
+      "price": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44,
+      "spark": [
+        5150.48,
+        5290.34,
+        5173.41,
+        5223.44,
+        5246.43
+      ],
+      "as_of": "2026-12-24"
+    },
+    "nikkei": {
+      "key": "nikkei",
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "region": "JAPAN",
+      "kind": "broad",
+      "price": 60615.39,
+      "change": 418.76,
+      "change_pct": 0.7,
+      "spark": [
+        60482.35,
+        61438.76,
+        61013.6,
+        60196.63,
+        60615.39
+      ],
+      "as_of": "2026-12-25"
+    },
+    "hangseng": {
+      "key": "hangseng",
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "region": "HONG KONG",
+      "kind": "broad",
+      "price": 22697.41,
+      "change": 103.92,
+      "change_pct": 0.46,
+      "spark": [
+        22006.64,
+        22214.8,
+        22230.68,
+        22593.49,
+        22697.41
+      ],
+      "as_of": "2026-12-24"
+    },
+    "ftse": {
+      "key": "ftse",
+      "symbol": "^FTSE",
+      "name": "FTSE 100",
+      "region": "UK",
+      "kind": "broad",
+      "price": 10938.0,
+      "change": 30.6,
+      "change_pct": 0.28,
+      "spark": [
+        10684.8,
+        10753.5,
+        10802.3,
+        10907.4,
+        10938.0
+      ],
+      "as_of": "2026-12-24"
+    },
+    "dax": {
+      "key": "dax",
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "region": "GERMANY",
+      "kind": "broad",
+      "price": 26305.62,
+      "change": 365.69,
+      "change_pct": 1.41,
+      "spark": [
+        25175.51,
+        25464.88,
+        25786.97,
+        25939.93,
+        26305.62
+      ],
+      "as_of": "2026-12-23"
+    }
+  },
+  "fx": {
+    "USDKRW": {
+      "key": "USDKRW",
+      "pair": "USD/KRW",
+      "rate": 1342.14,
+      "kind": "direct"
+    },
+    "USDJPY": {
+      "key": "USDJPY",
+      "pair": "USD/JPY",
+      "rate": 161.8,
+      "kind": "direct"
+    },
+    "EURUSD": {
+      "key": "EURUSD",
+      "pair": "EUR/USD",
+      "rate": 1.0716,
+      "kind": "inverse"
+    },
+    "USDCNY": {
+      "key": "USDCNY",
+      "pair": "USD/CNY",
+      "rate": 6.6703,
+      "kind": "direct"
+    },
+    "DXY": {
+      "key": "DXY",
+      "pair": "DXY",
+      "rate": 106.06,
+      "change": -0.31,
+      "change_pct": -0.29,
+      "kind": "index"
+    }
+  },
+  "commodities": {
+    "wti": {
+      "key": "wti",
+      "symbol": "CL=F",
+      "name": "WTI Crude",
+      "unit": "$",
+      "price": 80.93,
+      "change": -0.36,
+      "change_pct": -0.44
+    },
+    "gold": {
+      "key": "gold",
+      "symbol": "GC=F",
+      "name": "Gold",
+      "unit": "$",
+      "price": 3646.7,
+      "change": 28.1,
+      "change_pct": 0.78
+    },
+    "btc": {
+      "key": "btc",
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "unit": "$",
+      "price": 49416.05,
+      "change": 228.55,
+      "change_pct": 0.46
+    },
+    "ust10y": {
+      "key": "ust10y",
+      "symbol": "^TNX",
+      "name": "10Y UST Yield",
+      "unit": "%",
+      "price": 5.03,
+      "change": 0.0,
+      "change_pct": 0.0
+    },
+    "vix": {
+      "key": "vix",
+      "symbol": "^VIX",
+      "name": "VIX",
+      "unit": "",
+      "price": 14.82,
+      "change": -0.86,
+      "change_pct": -5.48
+    }
+  },
+  "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+      "published": "Thu, 24 Dec 2026 17:46:45 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+      "url": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+      "published": "Thu, 24 Dec 2026 15:05:11 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+      "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
+      "published": "Thu, 24 Dec 2026 17:56:23 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
+      "url": "https://www.cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
+      "published": "Thu, 24 Dec 2026 14:04:31 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Why the S&P 500 and Nvidia could be headed for new lows",
+      "url": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
+      "published": "Wed, 23 Dec 2026 19:00:01 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+      "published": "Wed, 23 Dec 2026 23:31:24 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "Fri, 25 Dec 2026 14:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "published": "Fri, 25 Dec 2026 13:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "published": "Fri, 25 Dec 2026 12:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Fri, 25 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+      "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+      "published": "Fri, 25 Dec 2026 10:05:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "published": "Thu, 24 Dec 2026 21:03:00 GMT"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
+      "url": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
+      "published": "2026-12-25 12:48:16"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "published": "2026-12-25 12:30:23"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+      "url": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+      "published": "2026-12-25 11:18:20"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "China’s central bank vows to maintain financial market stability",
+      "url": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
+      "published": "2026-12-25 11:13:11"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+      "url": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
+      "published": "2026-12-25 11:12:39"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Fulgent Genetics surged 64% after InvestingPro flagged it as undervalued",
+      "url": "https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
+      "published": "2026-12-25 11:09:27"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+      "published": "Fri, 25 Dec 2026 08:04:38 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+      "published": "Fri, 25 Dec 2026 11:10:06 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+      "published": "Fri, 25 Dec 2026 11:06:16 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+      "published": "Fri, 25 Dec 2026 10:41:03 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+      "published": "Fri, 25 Dec 2026 10:26:54 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+      "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+      "published": "Fri, 25 Dec 2026 14:00:08 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Wine investors toast gains after three years in the red",
+      "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+      "published": "Fri, 25 Dec 2026 05:00:18 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "published": "Fri, 25 Dec 2026 05:00:18 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Former BP boss lined up as chair of trading house Mercuria",
+      "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+      "published": "Thu, 24 Dec 2026 16:27:17 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Embattled asset managers notch up record dealmaking streak",
+      "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+      "published": "Thu, 24 Dec 2026 13:00:08 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+      "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+      "published": "Thu, 24 Dec 2026 06:07:06 GMT"
+    }
+  ],
+  "summary": {
+    "headlines": [
+      {
+        "title_ko": "美 CPI 서프라이즈에도 S&P 500·나스닥 사상최고 마감, 테크가 견인",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/05/13/stock-market-today.html",
+        "time_label": "23:00"
+      },
+      {
+        "title_ko": "연준, 인플레 둔화 흐름 속 추가 인하 경로 유지 관측",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/markets/us/fed-rate-cut-2026/",
+        "time_label": "21:30"
+      },
+      {
+        "title_ko": "삼성전자 CXL 메모리 양산 발표에 KOSPI 7,844 사상최고",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-05-14/kospi-record",
+        "time_label": "15:30"
+      },
+      {
+        "title_ko": "BOJ, 임금·물가 사이클 강화 시 추가 정상화 가능 시사",
+        "source": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/announcements/2026/",
+        "time_label": "10:00"
+      },
+      {
+        "title_ko": "英 1Q GDP 컨센서스 부합, 스타머 정치 리스크는 여전",
+        "source": "FT",
+        "url": "https://www.ft.com/content/uk-gdp-2026q1",
+        "time_label": "17:00"
+      }
+    ],
+    "market_summary_ko": "미국 인플레이션 경계감에도 테크 모멘텀이 지수를 끌어올렸고, 아시아 세션에서는 삼성전자 CXL 모멘텀에 KOSPI가 다시 사상최고를 갈아엎었다. Fed 인하 vs BOJ 인상 디버전스가 달러 강세를 떠받치는 가운데, 다음 분기점은 5/21 NVDA 실적이다.",
+    "risk_sentiment": "RISK-ON"
+  }
+}
