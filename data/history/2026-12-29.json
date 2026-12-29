@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-29 03:02 KST",
+  "as_of_kst": "2026-12-29 12:52 KST",
   "as_of_date": "2026-12-29",
   "as_of_weekday": "TUE",
-  "build_unix": 1798480972,
+  "build_unix": 1798516361,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -10,15 +10,15 @@
       "name": "S&P 500",
       "region": "USA",
       "kind": "broad",
-      "price": 7403.83,
-      "change": -27.1,
-      "change_pct": -0.36,
+      "price": 7418.97,
+      "change": -11.96,
+      "change_pct": -0.16,
       "spark": [
         7349.16,
         7318.07,
         7378.44,
         7430.93,
-        7403.83
+        7418.97
       ],
       "as_of": "2026-12-28"
     },
@@ -28,15 +28,15 @@
       "name": "NASDAQ Composite",
       "region": "USA",
       "kind": "tech",
-      "price": 25001.78,
-      "change": -185.37,
-      "change_pct": -0.74,
+      "price": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38,
       "spark": [
         25017.28,
         24745.98,
         25028.96,
         25187.15,
-        25001.78
+        25090.63
       ],
       "as_of": "2026-12-28"
     },
@@ -46,15 +46,15 @@
       "name": "Dow Jones 30",
       "region": "USA",
       "kind": "value",
-      "price": 50496.99,
-      "change": -42.16,
-      "change_pct": -0.08,
+      "price": 50481.92,
+      "change": -57.23,
+      "change_pct": -0.11,
       "spark": [
         49799.83,
         49781.23,
         50106.46,
         50539.15,
-        50496.99
+        50481.92
       ],
       "as_of": "2026-12-28"
     },
@@ -64,17 +64,17 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5246.43,
-      "change": 22.99,
-      "change_pct": 0.44,
+      "price": 5225.01,
+      "change": 85.92,
+      "change_pct": 1.67,
       "spark": [
-        5150.48,
-        5290.34,
         5173.41,
         5223.44,
-        5246.43
+        5246.43,
+        5139.09,
+        5225.01
       ],
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-29"
     },
     "nikkei": {
       "key": "nikkei",
@@ -82,17 +82,17 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 60245.04,
-      "change": -370.35,
-      "change_pct": -0.61,
+      "price": 60540.38,
+      "change": 593.11,
+      "change_pct": 0.99,
       "spark": [
-        61438.76,
-        61013.6,
         60196.63,
         60615.39,
-        60245.04
+        60245.04,
+        59947.27,
+        60540.38
       ],
-      "as_of": "2026-12-28"
+      "as_of": "2026-12-29"
     },
     "hangseng": {
       "key": "hangseng",
@@ -100,17 +100,17 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22697.41,
-      "change": 103.92,
-      "change_pct": 0.46,
+      "price": 22637.42,
+      "change": 253.87,
+      "change_pct": 1.13,
       "spark": [
-        22006.64,
-        22214.8,
         22230.68,
         22593.49,
-        22697.41
+        22697.41,
+        22383.55,
+        22637.42
       ],
-      "as_of": "2026-12-28"
+      "as_of": "2026-12-29"
     },
     "ftse": {
       "key": "ftse",
@@ -153,32 +153,32 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1337.87,
+      "rate": 1334.63,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 161.81,
+      "rate": 162.73,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0671,
+      "rate": 1.0669,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6705,
+      "rate": 6.6733,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 106.47,
-      "change": 0.41,
+      "rate": 106.46,
+      "change": 0.4,
       "change_pct": 0.38,
       "kind": "index"
     }
@@ -189,27 +189,27 @@
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "$",
-      "price": 79.5,
-      "change": -1.43,
-      "change_pct": -1.77
+      "price": 80.77,
+      "change": -0.16,
+      "change_pct": -0.2
     },
     "gold": {
       "key": "gold",
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3601.7,
-      "change": -45.0,
-      "change_pct": -1.23
+      "price": 3620.4,
+      "change": -26.3,
+      "change_pct": -0.72
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 48556.27,
-      "change": -680.72,
-      "change_pct": -1.38
+      "price": 49092.62,
+      "change": -144.37,
+      "change_pct": -0.29
     },
     "ust10y": {
       "key": "ust10y",
@@ -218,19 +218,25 @@
       "unit": "%",
       "price": 5.04,
       "change": 0.01,
-      "change_pct": 0.24
+      "change_pct": 0.16
     },
     "vix": {
       "key": "vix",
       "symbol": "^VIX",
       "name": "VIX",
       "unit": "",
-      "price": 15.92,
-      "change": 1.1,
-      "change_pct": 7.42
+      "price": 15.43,
+      "change": 0.61,
+      "change_pct": 4.12
     }
   },
   "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+      "url": "https://www.cnbc.com/2026/12/28/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "published": "Mon, 28 Dec 2026 23:28:42 GMT"
+    },
     {
       "source": "CNBC Markets",
       "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
@@ -241,13 +247,13 @@
       "source": "CNBC Markets",
       "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
       "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
-      "published": "Mon, 28 Dec 2026 14:45:27 GMT"
+      "published": "Mon, 28 Dec 2026 20:19:04 GMT"
     },
     {
       "source": "CNBC Markets",
       "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
       "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
-      "published": "Mon, 28 Dec 2026 12:39:50 GMT"
+      "published": "Mon, 28 Dec 2026 18:04:48 GMT"
     },
     {
       "source": "CNBC Markets",
@@ -262,118 +268,124 @@
       "published": "Sat, 26 Dec 2026 13:52:10 GMT"
     },
     {
-      "source": "CNBC Markets",
-      "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-      "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
-      "published": "Thu, 24 Dec 2026 17:46:45 GMT"
+      "source": "MarketWatch Top",
+      "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 02:39:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 17:45:00 GMT"
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 01:30:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-      "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 17:06:00 GMT"
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 01:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "The retirement cost families aren’t talking about",
-      "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 16:55:00 GMT"
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "published": "Tue, 29 Dec 2026 00:50:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 15:58:00 GMT"
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 20:59:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Markets face two new threats as a wild year draws to a close",
-      "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 15:39:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-      "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-      "published": "Mon, 28 Dec 2026 15:23:00 GMT"
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "published": "Mon, 28 Dec 2026 20:55:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Eddie Hearn says Matchroom is worth £2 billion amid sale reports",
-      "url": "https://www.investing.com/news/stock-market-news/eddie-hearn-says-matchroom-is-worth-2-billion-amid-sale-reports-5104917",
-      "published": "2026-12-28 17:36:45"
+      "title": "Trump’s Taiwan remarks raise concerns over US policy shift",
+      "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+      "published": "2026-12-29 03:42:20"
     },
     {
       "source": "Investing.com News",
-      "title": "Mario Gabelli reports $42,018 sale in Bancroft Fund",
-      "url": "https://www.investing.com/news/insider-trading-news/mario-gabelli-reports-42018-sale-in-bancroft-fund-93CH-5104915",
-      "published": "2026-12-28 17:30:55"
+      "title": "Hong Kong home prices ease for a second month in November",
+      "url": "https://www.investing.com/news/economy-news/hong-kong-home-prices-ease-for-a-second-month-in-november-5105730",
+      "published": "2026-12-29 03:36:17"
     },
     {
       "source": "Investing.com News",
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-      "url": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
-      "published": "2026-12-28 17:24:33"
+      "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
+      "published": "2026-12-29 03:33:39"
     },
     {
       "source": "Investing.com News",
-      "title": "Oil prices edge lower, shaking off US strike on Cuba",
-      "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
-      "published": "2026-12-28 17:24:22"
+      "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+      "url": "https://www.investing.com/news/stock-market-news/chinese-ai-app-tipsy-doubles-valuation-to-over-1-billion-bloomberg-reports-5105727",
+      "published": "2026-12-29 03:24:30"
     },
     {
       "source": "Investing.com News",
-      "title": "U.S. strikes Cuba, Havana vows to ’respond forcefully to any aggression’",
-      "url": "https://www.investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283",
-      "published": "2026-12-28 17:22:46"
+      "title": "Paysafe risk chief Richard Swales sells $47k in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/paysafe-risk-chief-richard-swales-sells-47k-in-company-stock-93CH-5105725",
+      "published": "2026-12-29 03:15:49"
     },
     {
       "source": "Investing.com News",
-      "title": "Skies over Cuba empty after US strikes, airspace bans",
-      "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
-      "published": "2026-12-28 17:18:56"
+      "title": "PU Prime’s Dream Fund Brings Christmas Gifts to 200 Children in Bogotá Through Community Initiative",
+      "url": "https://www.investing.com/news/company-news/pu-primes-dream-fund-brings-christmas-gifts-to-200-children-in-bogota-through-community-initiative-5105724",
+      "published": "2026-12-29 02:54:16"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-28/cuba-always-posed-a-national-security-threat-gen-clark-video",
-      "published": "Mon, 28 Dec 2026 17:44:00 GMT"
+      "title": "Latest Oil Market News and Analysis for Dec. 29",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+      "published": "Mon, 28 Dec 2026 23:08:52 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Operational Questions Emerge on Cuba Strike",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video",
-      "published": "Mon, 28 Dec 2026 17:42:45 GMT"
+      "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+      "published": "Tue, 29 Dec 2026 03:29:04 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
-      "published": "Mon, 28 Dec 2026 17:42:15 GMT"
+      "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+      "published": "Tue, 29 Dec 2026 03:19:56 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-      "published": "Sun, 27 Dec 2026 22:04:48 GMT"
+      "title": "Asian Equities Rise on Tech, Bonds and Dollar Slip: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+      "published": "Mon, 28 Dec 2026 22:17:00 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "US Stocks Fall as Trump Says He Won’t Veto Curbs on Chip Exports",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-      "published": "Mon, 28 Dec 2026 09:37:00 GMT"
+      "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+      "published": "Tue, 29 Dec 2026 02:46:48 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
-      "published": "Mon, 28 Dec 2026 17:10:19 GMT"
+      "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+      "published": "Tue, 29 Dec 2026 02:37:28 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+      "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+      "published": "Tue, 29 Dec 2026 01:00:01 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "How an Aussie digger became a test case down under",
+      "url": "https://www.ft.com/content/9a76f9fb-48b5-483c-b9ee-180e1e4322c1?syn-25a6b1a6=1",
+      "published": "Tue, 29 Dec 2026 00:01:01 GMT"
     },
     {
       "source": "FT Markets",
@@ -398,18 +410,6 @@
       "title": "Year in a word: The house",
       "url": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1",
       "published": "Mon, 28 Dec 2026 05:00:12 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
-      "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
-      "published": "Mon, 28 Dec 2026 02:39:01 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-      "published": "Sun, 27 Dec 2026 17:00:00 GMT"
     }
   ],
   "summary": {
