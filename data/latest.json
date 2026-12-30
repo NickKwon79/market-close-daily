@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2026-12-30 11:03 KST",
-  "as_of_date": "2026-12-30",
-  "as_of_weekday": "WED",
-  "build_unix": 1798596181,
+  "as_of_kst": "2026-12-31 00:29 KST",
+  "as_of_date": "2026-12-31",
+  "as_of_weekday": "THU",
+  "build_unix": 1798644563,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -10,17 +10,17 @@
       "name": "S&P 500",
       "region": "USA",
       "kind": "broad",
-      "price": 7393.4,
-      "change": -25.57,
-      "change_pct": -0.34,
+      "price": 7384.14,
+      "change": -9.26,
+      "change_pct": -0.13,
       "spark": [
-        7318.07,
         7378.44,
         7430.93,
         7418.97,
-        7393.4
+        7393.4,
+        7384.14
       ],
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     "nasdaq": {
       "key": "nasdaq",
@@ -28,17 +28,17 @@
       "name": "NASDAQ Composite",
       "region": "USA",
       "kind": "tech",
-      "price": 24936.33,
-      "change": -154.3,
-      "change_pct": -0.61,
+      "price": 24917.73,
+      "change": -18.6,
+      "change_pct": -0.07,
       "spark": [
-        24745.98,
         25028.96,
         25187.15,
         25090.63,
-        24936.33
+        24936.33,
+        24917.73
       ],
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     "dow": {
       "key": "dow",
@@ -46,17 +46,17 @@
       "name": "Dow Jones 30",
       "region": "USA",
       "kind": "value",
-      "price": 50455.94,
-      "change": -25.98,
-      "change_pct": -0.05,
+      "price": 50335.23,
+      "change": -120.71,
+      "change_pct": -0.24,
       "spark": [
-        49781.23,
         50106.46,
         50539.15,
         50481.92,
-        50455.94
+        50455.94,
+        50335.23
       ],
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     "kospi": {
       "key": "kospi",
@@ -64,15 +64,15 @@
       "name": "KOSPI",
       "region": "KOREA",
       "kind": "broad",
-      "price": 5168.95,
-      "change": 29.86,
-      "change_pct": 0.58,
+      "price": 5238.44,
+      "change": 99.35,
+      "change_pct": 1.93,
       "spark": [
         5173.41,
         5223.44,
         5246.43,
         5139.09,
-        5168.95
+        5238.44
       ],
       "as_of": "2026-12-30"
     },
@@ -82,15 +82,15 @@
       "name": "Nikkei 225",
       "region": "JAPAN",
       "kind": "broad",
-      "price": 61114.93,
-      "change": 1167.66,
-      "change_pct": 1.95,
+      "price": 60755.81,
+      "change": 808.54,
+      "change_pct": 1.35,
       "spark": [
         60196.63,
         60615.39,
         60245.04,
         59947.27,
-        61114.93
+        60755.81
       ],
       "as_of": "2026-12-30"
     },
@@ -100,15 +100,15 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22583.56,
-      "change": 200.01,
-      "change_pct": 0.89,
+      "price": 22723.81,
+      "change": 227.72,
+      "change_pct": 1.01,
       "spark": [
-        22230.68,
         22593.49,
         22697.41,
         22383.55,
-        22583.56
+        22496.09,
+        22723.81
       ],
       "as_of": "2026-12-30"
     },
@@ -118,17 +118,17 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10938.0,
-      "change": 30.6,
-      "change_pct": 0.28,
+      "price": 10963.62,
+      "change": 18.12,
+      "change_pct": 0.17,
       "spark": [
-        10684.8,
-        10753.5,
         10802.3,
         10907.4,
-        10938.0
+        10938.0,
+        10945.5,
+        10963.62
       ],
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     "dax": {
       "key": "dax",
@@ -136,50 +136,50 @@
       "name": "DAX",
       "region": "GERMANY",
       "kind": "broad",
-      "price": 26454.58,
-      "change": 148.96,
-      "change_pct": 0.57,
+      "price": 26585.06,
+      "change": 91.42,
+      "change_pct": 0.35,
       "spark": [
-        25464.88,
-        25786.97,
         25939.93,
         26305.62,
-        26454.58
+        26454.58,
+        26493.64,
+        26585.06
       ],
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     }
   },
   "fx": {
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1336.45,
+      "rate": 1334.1801,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 162.75,
+      "rate": 162.25,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0629,
+      "rate": 1.0616,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6646,
+      "rate": 6.6523,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 106.79,
-      "change": 0.39,
-      "change_pct": 0.36,
+      "rate": 106.86,
+      "change": 0.05,
+      "change_pct": 0.04,
       "kind": "index"
     }
   },
@@ -189,45 +189,45 @@
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "$",
-      "price": 78.46,
-      "change": -1.43,
-      "change_pct": -1.79
+      "price": 76.88,
+      "change": -2.05,
+      "change_pct": -2.6
     },
     "gold": {
       "key": "gold",
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "$",
-      "price": 3563.8,
-      "change": -39.3,
-      "change_pct": -1.09
+      "price": 3560.1,
+      "change": -4.1,
+      "change_pct": -0.12
     },
     "btc": {
       "key": "btc",
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 48117.88,
-      "change": -847.15,
-      "change_pct": -1.73
+      "price": 48866.19,
+      "change": 833.11,
+      "change_pct": 1.73
     },
     "ust10y": {
       "key": "ust10y",
       "symbol": "^TNX",
       "name": "10Y UST Yield",
       "unit": "%",
-      "price": 5.06,
-      "change": 0.03,
-      "change_pct": 0.56
+      "price": 5.07,
+      "change": 0.0,
+      "change_pct": 0.08
     },
     "vix": {
       "key": "vix",
       "symbol": "^VIX",
       "name": "VIX",
       "unit": "",
-      "price": 15.55,
-      "change": 0.12,
-      "change_pct": 0.78
+      "price": 15.44,
+      "change": -0.11,
+      "change_pct": -0.71
     }
   },
   "headlines_raw": [
@@ -269,147 +269,147 @@
     },
     {
       "source": "MarketWatch Top",
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 01:45:00 GMT"
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 14:30:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 01:33:00 GMT"
+      "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+      "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 14:00:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
       "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+      "published": "Wed, 30 Dec 2026 13:15:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 12:30:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 23:45:00 GMT"
+      "published": "Wed, 30 Dec 2026 12:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 23:11:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 19:33:00 GMT"
+      "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+      "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 12:01:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Trump signals progress in Cuba talks, says Rubio presenting U.S. terms",
-      "url": "https://www.investing.com/news/economy-news/trump-signals-progress-in-cuba-talks-says-rubio-presenting-us-terms-5107005",
-      "published": "2026-12-30 01:47:28"
+      "title": "Explainer-What we know about the hack that hit Google’s AI models",
+      "url": "https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504",
+      "published": "2026-12-30 15:12:23"
     },
     {
       "source": "Investing.com News",
-      "title": "Ceribell director sells $766,750 in company stock",
-      "url": "https://www.investing.com/news/insider-trading-news/ceribell-director-sells-766750-in-company-stock-93CH-5107004",
-      "published": "2026-12-30 01:45:48"
+      "title": "Pharos Launches Post-Quantum Devnet Spanning Transactions, Consensus and Networking",
+      "url": "https://www.investing.com/news/press-releases/pharos-launches-postquantum-devnet-spanning-transactions-consensus-and-networking-5107521",
+      "published": "2026-12-30 15:11:36"
     },
     {
       "source": "Investing.com News",
-      "title": "For most Cubans, day-to-day survival remains the priority",
-      "url": "https://www.investing.com/news/economy-news/for-most-cubans-daytoday-survival-remains-the-priority-5106348",
-      "published": "2026-12-30 01:42:43"
+      "title": "Why is Cloudflare stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
+      "published": "2026-12-30 15:11:30"
     },
     {
       "source": "Investing.com News",
-      "title": "Iraq’s Kataib Hezbollah reaffirms backing for arms control pact",
-      "url": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-      "published": "2026-12-30 01:42:26"
+      "title": "Evercore ISI keeps Fermi stock rating, $11 target on Texas deal",
+      "url": "https://www.investing.com/news/analyst-ratings/evercore-isi-keeps-fermi-stock-rating-11-target-on-texas-deal-93CH-5107518",
+      "published": "2026-12-30 15:10:43"
     },
     {
       "source": "Investing.com News",
-      "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-      "url": "https://www.investing.com/news/economy-news/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes-5107001",
-      "published": "2026-12-30 01:36:20"
+      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.30%",
+      "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-030-5107517",
+      "published": "2026-12-30 15:10:03"
     },
     {
       "source": "Investing.com News",
-      "title": "Terawulf CEO Paul Prager sells $5.0M in company shares",
-      "url": "https://www.investing.com/news/insider-trading-news/terawulf-ceo-paul-prager-sells-50m-in-company-shares-93CH-5106999",
-      "published": "2026-12-30 01:31:02"
+      "title": "Why is Akamai Technologies stock rallying today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-akamai-technologies-stock-rallying-today-93CH-5107515",
+      "published": "2026-12-30 15:09:30"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Stocks Pare Losses as Investors Rotate out of Tech: Markets Wrap",
+      "title": "Stocks Firm Into Year-End With Fed Minutes Ahead: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
       "published": "Tue, 29 Dec 2026 22:20:55 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Latest Oil Market News and Analysis for Dec. 30",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
-      "published": "Tue, 29 Dec 2026 23:13:09 GMT"
+      "title": "Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/codelco-s-latest-output-drop-puts-reduced-copper-target-in-doubt",
+      "published": "Wed, 30 Dec 2026 15:04:01 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
-      "published": "Wed, 30 Dec 2026 01:00:00 GMT"
+      "title": "US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+      "published": "Wed, 30 Dec 2026 12:48:36 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-      "published": "Tue, 29 Dec 2026 23:57:14 GMT"
+      "title": "CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/csn-unlocks-1-2-billion-ahead-of-cement-sale-to-china-s-huaxin",
+      "published": "Wed, 30 Dec 2026 14:21:27 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-      "published": "Tue, 29 Dec 2026 23:32:32 GMT"
+      "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
+      "published": "Wed, 30 Dec 2026 14:19:10 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-      "published": "Mon, 28 Dec 2026 22:17:00 GMT"
+      "title": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
+      "published": "Wed, 30 Dec 2026 14:16:54 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
-      "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
-      "published": "Tue, 29 Dec 2026 23:02:55 GMT"
+      "title": "George Soros gives Open Society Foundations control of family office",
+      "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 14:00:03 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
-      "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
-      "published": "Tue, 29 Dec 2026 14:00:02 GMT"
+      "title": "How to thrive in volatile markets",
+      "url": "https://www.ft.com/content/6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 11:00:03 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
-      "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
-      "published": "Tue, 29 Dec 2026 13:28:09 GMT"
+      "title": "Tech investors power record year for sports team takeovers",
+      "url": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 11:00:03 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "US takes record share of private capital fundraising despite Trump turbulence",
-      "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
-      "published": "Tue, 29 Dec 2026 11:00:02 GMT"
+      "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
+      "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 05:00:24 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "European IPOs buck global trend to shrink in 2026",
-      "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
-      "published": "Tue, 29 Dec 2026 05:00:12 GMT"
+      "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+      "url": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 05:00:13 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "10 ‘grey swans’ for markets in 2027",
-      "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
-      "published": "Tue, 29 Dec 2026 05:00:12 GMT"
+      "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+      "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+      "published": "Wed, 30 Dec 2026 05:00:13 GMT"
     }
   ],
   "summary": {
