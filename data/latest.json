@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2027-01-01 10:58 KST",
-  "as_of_date": "2027-01-01",
-  "as_of_weekday": "FRI",
-  "build_unix": 1798768732,
+  "as_of_kst": "2027-01-02 00:57 KST",
+  "as_of_date": "2027-01-02",
+  "as_of_weekday": "SAT",
+  "build_unix": 1798819078,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -100,15 +100,15 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22723.81,
-      "change": 227.72,
-      "change_pct": 1.01,
+      "price": 22773.48,
+      "change": 49.67,
+      "change_pct": 0.22,
       "spark": [
-        22593.49,
         22697.41,
         22383.55,
         22496.09,
-        22723.81
+        22723.81,
+        22773.48
       ],
       "as_of": "2026-12-31"
     },
@@ -118,15 +118,15 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10948.6,
-      "change": 3.1,
-      "change_pct": 0.03,
+      "price": 10960.3,
+      "change": 11.7,
+      "change_pct": 0.11,
       "spark": [
-        10802.3,
         10907.4,
         10938.0,
         10945.5,
-        10948.6
+        10948.6,
+        10960.3
       ],
       "as_of": "2026-12-31"
     },
@@ -153,33 +153,33 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1333.61,
+      "rate": 1326.8,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 162.43,
+      "rate": 162.55,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0597,
+      "rate": 1.0552,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.7052,
+      "rate": 6.665,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 107.45,
-      "change": 0.45,
-      "change_pct": 0.42,
+      "rate": 107.44,
+      "change": 0.44,
+      "change_pct": 0.41,
       "kind": "index"
     }
   },
@@ -189,9 +189,9 @@
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 49130.81,
-      "change": -807.39,
-      "change_pct": -1.62
+      "price": 49015.92,
+      "change": -307.27,
+      "change_pct": -0.62
     },
     "ust10y": {
       "key": "ust10y",
@@ -213,6 +213,12 @@
     }
   },
   "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+      "published": "Fri, 01 Jan 2027 14:12:09 GMT"
+    },
     {
       "source": "CNBC Markets",
       "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
@@ -244,118 +250,118 @@
       "published": "Wed, 30 Dec 2026 18:00:01 GMT"
     },
     {
-      "source": "CNBC Markets",
-      "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
-      "url": "https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html",
-      "published": "Wed, 30 Dec 2026 20:26:14 GMT"
-    },
-    {
       "source": "MarketWatch Top",
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:45:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:31:00 GMT"
+      "published": "Fri, 01 Jan 2027 15:45:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
       "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:15:00 GMT"
+      "published": "Fri, 01 Jan 2027 15:35:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 15:32:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
       "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:07:00 GMT"
+      "published": "Fri, 01 Jan 2027 14:51:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-      "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 20:59:00 GMT"
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 14:48:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 20:35:00 GMT"
+      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 13:15:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase",
-      "url": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
-      "published": "2027-01-01 01:17:43"
+      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
+      "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+      "published": "2027-01-01 15:07:34"
     },
     {
       "source": "Investing.com News",
-      "title": "Glenbrook Capital buys $41,454 in SenesTech stock",
-      "url": "https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
-      "published": "2027-01-01 01:15:59"
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+      "published": "2027-01-01 14:36:31"
     },
     {
       "source": "Investing.com News",
-      "title": "Seabridge Gold KSM joint venture talks collapse, loan extended",
-      "url": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
-      "published": "2027-01-01 01:08:35"
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+      "published": "2027-01-01 14:12:21"
     },
     {
       "source": "Investing.com News",
-      "title": "South Korea exports post best year in more than half a century on AI boom",
-      "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
-      "published": "2027-01-01 01:06:21"
+      "title": "Thursday insider buys and sells: Energy, biotech, and more",
+      "url": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+      "published": "2027-01-01 14:01:26"
     },
     {
       "source": "Investing.com News",
-      "title": "US stocks stumble to end 2026, down for fourth straight day",
-      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-      "published": "2027-01-01 00:48:24"
+      "title": "Stifel reiterates Buy on Glaukos stock after Epioxa physician panel",
+      "url": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
+      "published": "2027-01-01 13:41:03"
     },
     {
       "source": "Investing.com News",
-      "title": "Nirmal Bastola buys $20,000 in SRX Global stock",
-      "url": "https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
-      "published": "2027-01-01 00:45:51"
+      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+      "url": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
+      "published": "2027-01-01 12:13:25"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
-      "published": "Fri, 01 Jan 2027 01:23:40 GMT"
+      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "published": "Fri, 01 Jan 2027 15:16:47 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
-      "published": "Thu, 31 Dec 2026 23:00:05 GMT"
+      "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+      "published": "Fri, 01 Jan 2027 14:00:17 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
-      "published": "Thu, 31 Dec 2026 21:44:04 GMT"
+      "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+      "published": "Fri, 01 Jan 2027 13:44:10 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
-      "published": "Thu, 31 Dec 2026 10:42:28 GMT"
+      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "published": "Fri, 01 Jan 2027 12:04:56 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-      "published": "Thu, 31 Dec 2026 21:42:53 GMT"
+      "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+      "published": "Fri, 01 Jan 2027 11:32:47 GMT"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-      "published": "Thu, 31 Dec 2026 12:44:18 GMT"
+      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+      "published": "Fri, 01 Jan 2027 10:06:54 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Trump says ‘nothing imminent’ on Iran",
+      "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+      "published": "Fri, 01 Jan 2027 02:55:23 GMT"
     },
     {
       "source": "FT Markets",
@@ -386,12 +392,6 @@
       "title": "Q&A: What happens next if you’re in line for car finance compensation?",
       "url": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
       "published": "Thu, 31 Dec 2026 10:59:42 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "UK stocks’ biggest winners and losers of 2026",
-      "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
-      "published": "Thu, 31 Dec 2026 05:00:28 GMT"
     }
   ],
   "summary": {

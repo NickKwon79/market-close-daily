@@ -1,0 +1,433 @@
+{
+  "as_of_kst": "2027-01-02 00:57 KST",
+  "as_of_date": "2027-01-02",
+  "as_of_weekday": "SAT",
+  "build_unix": 1798819078,
+  "indexes": {
+    "sp500": {
+      "key": "sp500",
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "region": "USA",
+      "kind": "broad",
+      "price": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
+      "spark": [
+        7430.93,
+        7418.97,
+        7393.4,
+        7331.44,
+        7265.61
+      ],
+      "as_of": "2026-12-31"
+    },
+    "nasdaq": {
+      "key": "nasdaq",
+      "symbol": "^IXIC",
+      "name": "NASDAQ Composite",
+      "region": "USA",
+      "kind": "tech",
+      "price": 24493.17,
+      "change": -236.65,
+      "change_pct": -0.96,
+      "spark": [
+        25187.15,
+        25090.63,
+        24936.33,
+        24729.82,
+        24493.17
+      ],
+      "as_of": "2026-12-31"
+    },
+    "dow": {
+      "key": "dow",
+      "symbol": "^DJI",
+      "name": "Dow Jones 30",
+      "region": "USA",
+      "kind": "value",
+      "price": 49520.78,
+      "change": -441.73,
+      "change_pct": -0.88,
+      "spark": [
+        50539.15,
+        50481.92,
+        50455.94,
+        49962.51,
+        49520.78
+      ],
+      "as_of": "2026-12-31"
+    },
+    "kospi": {
+      "key": "kospi",
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "region": "KOREA",
+      "kind": "broad",
+      "price": 5177.8,
+      "change": -60.64,
+      "change_pct": -1.16,
+      "spark": [
+        5223.44,
+        5246.43,
+        5139.09,
+        5238.44,
+        5177.8
+      ],
+      "as_of": "2026-12-30"
+    },
+    "nikkei": {
+      "key": "nikkei",
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "region": "JAPAN",
+      "kind": "broad",
+      "price": 61060.46,
+      "change": 304.65,
+      "change_pct": 0.5,
+      "spark": [
+        60615.39,
+        60245.04,
+        59947.27,
+        60755.81,
+        61060.46
+      ],
+      "as_of": "2026-12-30"
+    },
+    "hangseng": {
+      "key": "hangseng",
+      "symbol": "^HSI",
+      "name": "Hang Seng",
+      "region": "HONG KONG",
+      "kind": "broad",
+      "price": 22773.48,
+      "change": 49.67,
+      "change_pct": 0.22,
+      "spark": [
+        22697.41,
+        22383.55,
+        22496.09,
+        22723.81,
+        22773.48
+      ],
+      "as_of": "2026-12-31"
+    },
+    "ftse": {
+      "key": "ftse",
+      "symbol": "^FTSE",
+      "name": "FTSE 100",
+      "region": "UK",
+      "kind": "broad",
+      "price": 10960.3,
+      "change": 11.7,
+      "change_pct": 0.11,
+      "spark": [
+        10907.4,
+        10938.0,
+        10945.5,
+        10948.6,
+        10960.3
+      ],
+      "as_of": "2026-12-31"
+    },
+    "dax": {
+      "key": "dax",
+      "symbol": "^GDAXI",
+      "name": "DAX",
+      "region": "GERMANY",
+      "kind": "broad",
+      "price": 26585.06,
+      "change": 91.42,
+      "change_pct": 0.35,
+      "spark": [
+        25939.93,
+        26305.62,
+        26454.58,
+        26493.64,
+        26585.06
+      ],
+      "as_of": "2026-12-30"
+    }
+  },
+  "fx": {
+    "USDKRW": {
+      "key": "USDKRW",
+      "pair": "USD/KRW",
+      "rate": 1326.8,
+      "kind": "direct"
+    },
+    "USDJPY": {
+      "key": "USDJPY",
+      "pair": "USD/JPY",
+      "rate": 162.55,
+      "kind": "direct"
+    },
+    "EURUSD": {
+      "key": "EURUSD",
+      "pair": "EUR/USD",
+      "rate": 1.0552,
+      "kind": "inverse"
+    },
+    "USDCNY": {
+      "key": "USDCNY",
+      "pair": "USD/CNY",
+      "rate": 6.665,
+      "kind": "direct"
+    },
+    "DXY": {
+      "key": "DXY",
+      "pair": "DXY",
+      "rate": 107.44,
+      "change": 0.44,
+      "change_pct": 0.41,
+      "kind": "index"
+    }
+  },
+  "commodities": {
+    "btc": {
+      "key": "btc",
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "unit": "$",
+      "price": 49015.92,
+      "change": -307.27,
+      "change_pct": -0.62
+    },
+    "ust10y": {
+      "key": "ust10y",
+      "symbol": "^TNX",
+      "name": "10Y UST Yield",
+      "unit": "%",
+      "price": 5.2,
+      "change": 0.14,
+      "change_pct": 2.85
+    },
+    "vix": {
+      "key": "vix",
+      "symbol": "^VIX",
+      "name": "VIX",
+      "unit": "",
+      "price": 17.69,
+      "change": 0.87,
+      "change_pct": 5.17
+    }
+  },
+  "headlines_raw": [
+    {
+      "source": "CNBC Markets",
+      "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+      "published": "Fri, 01 Jan 2027 14:12:09 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+      "url": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+      "published": "Thu, 31 Dec 2026 17:56:19 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
+      "url": "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html",
+      "published": "Thu, 31 Dec 2026 16:00:01 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+      "url": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
+      "published": "Thu, 31 Dec 2026 16:06:09 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "url": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "published": "Wed, 30 Dec 2026 22:42:23 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
+      "published": "Wed, 30 Dec 2026 18:00:01 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 15:45:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 15:35:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 15:32:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 14:51:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 14:48:00 GMT"
+    },
+    {
+      "source": "MarketWatch Top",
+      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 13:15:00 GMT"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
+      "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+      "published": "2027-01-01 15:07:34"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+      "published": "2027-01-01 14:36:31"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+      "published": "2027-01-01 14:12:21"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Thursday insider buys and sells: Energy, biotech, and more",
+      "url": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+      "published": "2027-01-01 14:01:26"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Stifel reiterates Buy on Glaukos stock after Epioxa physician panel",
+      "url": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
+      "published": "2027-01-01 13:41:03"
+    },
+    {
+      "source": "Investing.com News",
+      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+      "url": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
+      "published": "2027-01-01 12:13:25"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "published": "Fri, 01 Jan 2027 15:16:47 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+      "published": "Fri, 01 Jan 2027 14:00:17 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+      "published": "Fri, 01 Jan 2027 13:44:10 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "published": "Fri, 01 Jan 2027 12:04:56 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+      "published": "Fri, 01 Jan 2027 11:32:47 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+      "published": "Fri, 01 Jan 2027 10:06:54 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Trump says ‘nothing imminent’ on Iran",
+      "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+      "published": "Fri, 01 Jan 2027 02:55:23 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "published": "Thu, 31 Dec 2026 23:03:47 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "US stocks post slim gains in worst year since 2022",
+      "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+      "published": "Thu, 31 Dec 2026 21:03:17 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Copper surges after Trump imposes new tariff",
+      "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+      "published": "Thu, 31 Dec 2026 20:31:21 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+      "url": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+      "published": "Thu, 31 Dec 2026 11:00:07 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Q&A: What happens next if you’re in line for car finance compensation?",
+      "url": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
+      "published": "Thu, 31 Dec 2026 10:59:42 GMT"
+    }
+  ],
+  "summary": {
+    "headlines": [
+      {
+        "title_ko": "美 CPI 서프라이즈에도 S&P 500·나스닥 사상최고 마감, 테크가 견인",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/05/13/stock-market-today.html",
+        "time_label": "23:00"
+      },
+      {
+        "title_ko": "연준, 인플레 둔화 흐름 속 추가 인하 경로 유지 관측",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/markets/us/fed-rate-cut-2026/",
+        "time_label": "21:30"
+      },
+      {
+        "title_ko": "삼성전자 CXL 메모리 양산 발표에 KOSPI 7,844 사상최고",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-05-14/kospi-record",
+        "time_label": "15:30"
+      },
+      {
+        "title_ko": "BOJ, 임금·물가 사이클 강화 시 추가 정상화 가능 시사",
+        "source": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/announcements/2026/",
+        "time_label": "10:00"
+      },
+      {
+        "title_ko": "英 1Q GDP 컨센서스 부합, 스타머 정치 리스크는 여전",
+        "source": "FT",
+        "url": "https://www.ft.com/content/uk-gdp-2026q1",
+        "time_label": "17:00"
+      }
+    ],
+    "market_summary_ko": "미국 인플레이션 경계감에도 테크 모멘텀이 지수를 끌어올렸고, 아시아 세션에서는 삼성전자 CXL 모멘텀에 KOSPI가 다시 사상최고를 갈아엎었다. Fed 인하 vs BOJ 인상 디버전스가 달러 강세를 떠받치는 가운데, 다음 분기점은 5/21 NVDA 실적이다.",
+    "risk_sentiment": "RISK-ON"
+  }
+}
