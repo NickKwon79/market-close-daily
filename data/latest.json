@@ -1,8 +1,8 @@
 {
-  "as_of_kst": "2027-01-01 00:37 KST",
+  "as_of_kst": "2027-01-01 10:58 KST",
   "as_of_date": "2027-01-01",
   "as_of_weekday": "FRI",
-  "build_unix": 1798731436,
+  "build_unix": 1798768732,
   "indexes": {
     "sp500": {
       "key": "sp500",
@@ -10,15 +10,15 @@
       "name": "S&P 500",
       "region": "USA",
       "kind": "broad",
-      "price": 7267.42,
-      "change": -64.02,
-      "change_pct": -0.87,
+      "price": 7265.61,
+      "change": -65.83,
+      "change_pct": -0.9,
       "spark": [
         7430.93,
         7418.97,
         7393.4,
         7331.44,
-        7267.42
+        7265.61
       ],
       "as_of": "2026-12-31"
     },
@@ -28,15 +28,15 @@
       "name": "NASDAQ Composite",
       "region": "USA",
       "kind": "tech",
-      "price": 24458.85,
-      "change": -270.97,
-      "change_pct": -1.1,
+      "price": 24493.17,
+      "change": -236.65,
+      "change_pct": -0.96,
       "spark": [
         25187.15,
         25090.63,
         24936.33,
         24729.82,
-        24458.85
+        24493.17
       ],
       "as_of": "2026-12-31"
     },
@@ -46,15 +46,15 @@
       "name": "Dow Jones 30",
       "region": "USA",
       "kind": "value",
-      "price": 49547.06,
-      "change": -415.45,
-      "change_pct": -0.83,
+      "price": 49520.78,
+      "change": -441.73,
+      "change_pct": -0.88,
       "spark": [
         50539.15,
         50481.92,
         50455.94,
         49962.51,
-        49547.06
+        49520.78
       ],
       "as_of": "2026-12-31"
     },
@@ -100,15 +100,15 @@
       "name": "Hang Seng",
       "region": "HONG KONG",
       "kind": "broad",
-      "price": 22773.48,
-      "change": 49.67,
-      "change_pct": 0.22,
+      "price": 22723.81,
+      "change": 227.72,
+      "change_pct": 1.01,
       "spark": [
+        22593.49,
         22697.41,
         22383.55,
         22496.09,
-        22723.81,
-        22773.48
+        22723.81
       ],
       "as_of": "2026-12-31"
     },
@@ -118,15 +118,15 @@
       "name": "FTSE 100",
       "region": "UK",
       "kind": "broad",
-      "price": 10954.15,
-      "change": 5.55,
-      "change_pct": 0.05,
+      "price": 10948.6,
+      "change": 3.1,
+      "change_pct": 0.03,
       "spark": [
+        10802.3,
         10907.4,
         10938.0,
         10945.5,
-        10948.6,
-        10954.15
+        10948.6
       ],
       "as_of": "2026-12-31"
     },
@@ -153,33 +153,33 @@
     "USDKRW": {
       "key": "USDKRW",
       "pair": "USD/KRW",
-      "rate": 1328.11,
+      "rate": 1333.61,
       "kind": "direct"
     },
     "USDJPY": {
       "key": "USDJPY",
       "pair": "USD/JPY",
-      "rate": 162.77,
+      "rate": 162.43,
       "kind": "direct"
     },
     "EURUSD": {
       "key": "EURUSD",
       "pair": "EUR/USD",
-      "rate": 1.0574,
+      "rate": 1.0597,
       "kind": "inverse"
     },
     "USDCNY": {
       "key": "USDCNY",
       "pair": "USD/CNY",
-      "rate": 6.6536,
+      "rate": 6.7052,
       "kind": "direct"
     },
     "DXY": {
       "key": "DXY",
       "pair": "DXY",
-      "rate": 107.2,
-      "change": 0.2,
-      "change_pct": 0.19,
+      "rate": 107.45,
+      "change": 0.45,
+      "change_pct": 0.42,
       "kind": "index"
     }
   },
@@ -189,35 +189,47 @@
       "symbol": "BTC-USD",
       "name": "Bitcoin",
       "unit": "$",
-      "price": 50214.31,
-      "change": 276.11,
-      "change_pct": 0.55
+      "price": 49130.81,
+      "change": -807.39,
+      "change_pct": -1.62
     },
     "ust10y": {
       "key": "ust10y",
       "symbol": "^TNX",
       "name": "10Y UST Yield",
       "unit": "%",
-      "price": 5.18,
-      "change": 0.12,
-      "change_pct": 2.35
+      "price": 5.2,
+      "change": 0.14,
+      "change_pct": 2.85
     },
     "vix": {
       "key": "vix",
       "symbol": "^VIX",
       "name": "VIX",
       "unit": "",
-      "price": 17.68,
-      "change": 0.86,
-      "change_pct": 5.11
+      "price": 17.69,
+      "change": 0.87,
+      "change_pct": 5.17
     }
   },
   "headlines_raw": [
     {
       "source": "CNBC Markets",
+      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+      "url": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+      "published": "Thu, 31 Dec 2026 17:56:19 GMT"
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
+      "url": "https://www.cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html",
+      "published": "Thu, 31 Dec 2026 16:00:01 GMT"
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
       "url": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
-      "published": "Thu, 31 Dec 2026 14:00:49 GMT"
+      "published": "Thu, 31 Dec 2026 16:06:09 GMT"
     },
     {
       "source": "CNBC Markets",
@@ -238,130 +250,130 @@
       "published": "Wed, 30 Dec 2026 20:26:14 GMT"
     },
     {
-      "source": "CNBC Markets",
-      "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
-      "url": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
-      "published": "Tue, 29 Dec 2026 17:58:57 GMT"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
-      "url": "https://www.cnbc.com/2026/12/29/cash-paper-and-landline-phones-these-stocks-win-as-cyber-risks-mount-in-2027-.html",
-      "published": "Tue, 29 Dec 2026 17:01:54 GMT"
+      "source": "MarketWatch Top",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 23:45:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-      "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 15:32:00 GMT"
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 23:31:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
-      "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 15:03:00 GMT"
-    },
-    {
-      "source": "MarketWatch Top",
-      "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-      "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 14:46:00 GMT"
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 23:15:00 GMT"
     },
     {
       "source": "MarketWatch Top",
       "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
       "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 14:43:00 GMT"
+      "published": "Thu, 31 Dec 2026 23:07:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 14:30:00 GMT"
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 20:59:00 GMT"
     },
     {
       "source": "MarketWatch Top",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 14:28:00 GMT"
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "published": "Thu, 31 Dec 2026 20:35:00 GMT"
     },
     {
       "source": "Investing.com News",
-      "title": "Kroger sends workers talking points amid media, government criticism-memo",
-      "url": "https://www.investing.com/news/stock-market-news/kroger-sends-workers-talking-points-amid-media-government-criticismmemo-5108874",
-      "published": "2026-12-31 15:24:35"
+      "title": "Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase",
+      "url": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
+      "published": "2027-01-01 01:17:43"
     },
     {
       "source": "Investing.com News",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "url": "https://www.investing.com/news/economy-news/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026-5108873",
-      "published": "2026-12-31 15:18:21"
+      "title": "Glenbrook Capital buys $41,454 in SenesTech stock",
+      "url": "https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
+      "published": "2027-01-01 01:15:59"
     },
     {
       "source": "Investing.com News",
-      "title": "Joby Aviation stock hits 52-week low at $3.20",
-      "url": "https://www.investing.com/news/company-news/joby-aviation-stock-hits-52week-low-at-320-93CH-5108883",
-      "published": "2026-12-31 15:15:50"
+      "title": "Seabridge Gold KSM joint venture talks collapse, loan extended",
+      "url": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
+      "published": "2027-01-01 01:08:35"
     },
     {
       "source": "Investing.com News",
-      "title": "Firstsun Capital Bancorp stock hits 52-week low at 31.78 USD",
-      "url": "https://www.investing.com/news/company-news/firstsun-capital-bancorp-stock-hits-52week-low-at-3178-usd-93CH-5108877",
-      "published": "2026-12-31 15:13:15"
+      "title": "South Korea exports post best year in more than half a century on AI boom",
+      "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+      "published": "2027-01-01 01:06:21"
     },
     {
       "source": "Investing.com News",
-      "title": "Slide Insurance stock gets Hold rating, $23 price target from Freedom Broker",
-      "url": "https://www.investing.com/news/analyst-ratings/slide-insurance-stock-gets-hold-rating-23-price-target-from-freedom-broker-93CH-5108875",
-      "published": "2026-12-31 15:12:57"
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
+      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "published": "2027-01-01 00:48:24"
     },
     {
       "source": "Investing.com News",
-      "title": "American Integrity Insurance stock gets Hold rating, $31 target at Freedom Broker",
-      "url": "https://www.investing.com/news/analyst-ratings/american-integrity-insurance-stock-gets-hold-rating-31-target-at-freedom-broker-93CH-5108876",
-      "published": "2026-12-31 15:12:57"
+      "title": "Nirmal Bastola buys $20,000 in SRX Global stock",
+      "url": "https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
+      "published": "2027-01-01 00:45:51"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
+      "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+      "published": "Fri, 01 Jan 2027 01:23:40 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+      "published": "Thu, 31 Dec 2026 23:00:05 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+      "published": "Thu, 31 Dec 2026 21:44:04 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+      "published": "Thu, 31 Dec 2026 10:42:28 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+      "published": "Thu, 31 Dec 2026 21:42:53 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
       "published": "Thu, 31 Dec 2026 12:44:18 GMT"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "US Private School Borrowing Hits Near-Record $620 Million in 2026",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026",
-      "published": "Thu, 31 Dec 2026 15:09:46 GMT"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability",
-      "published": "Thu, 31 Dec 2026 15:08:49 GMT"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
-      "published": "Thu, 31 Dec 2026 15:00:01 GMT"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Oil Surge Dents Stocks and Bonds Into Year-End: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-      "published": "Wed, 30 Dec 2026 22:16:28 GMT"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "US Benchmark Yield Set to End 2026 at Highest in 27 Years",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-      "published": "Thu, 31 Dec 2026 00:23:28 GMT"
+      "source": "FT Markets",
+      "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "published": "Thu, 31 Dec 2026 23:03:47 GMT"
     },
     {
       "source": "FT Markets",
-      "title": "Oil rises as Trump considers new strikes on Iran",
-      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-      "published": "Thu, 31 Dec 2026 14:44:10 GMT"
+      "title": "US stocks post slim gains in worst year since 2022",
+      "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+      "published": "Thu, 31 Dec 2026 21:03:17 GMT"
+    },
+    {
+      "source": "FT Markets",
+      "title": "Copper surges after Trump imposes new tariff",
+      "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+      "published": "Thu, 31 Dec 2026 20:31:21 GMT"
     },
     {
       "source": "FT Markets",
@@ -377,20 +389,8 @@
     },
     {
       "source": "FT Markets",
-      "title": "Copper surges after Trump imposes new tariff",
-      "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-      "published": "Thu, 31 Dec 2026 09:49:40 GMT"
-    },
-    {
-      "source": "FT Markets",
       "title": "UK stocks’ biggest winners and losers of 2026",
       "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
-      "published": "Thu, 31 Dec 2026 05:00:28 GMT"
-    },
-    {
-      "source": "FT Markets",
-      "title": "Humans are still needed as AI credit analysis accelerates",
-      "url": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
       "published": "Thu, 31 Dec 2026 05:00:28 GMT"
     }
   ],
